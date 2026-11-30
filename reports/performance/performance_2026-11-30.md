@@ -1,23 +1,23 @@
 # Performance report 2026-11-30
 
-Predictions with results: 1513 of 1532 published. New results added this run: 981.
+Predictions with results: 1515 of 1667 published. New results added this run: 2.
 
-Benchmark, season 2026-27 to 2026-11-29 (2187 finished fixtures, Rob's 14 leagues, clean out of sample): 3+ goals in High 100 of 148, Medium 206 of 323, trump card 3 of 5, rejected 947 of 1711. Band counts, not the chance of any one fixture.
+Benchmark, season 2026-27 to 2026-11-30 (2189 finished fixtures, Rob's 14 leagues, clean out of sample): 3+ goals in High 99 of 146, Medium 209 of 329, trump card 3 of 5, rejected 945 of 1709. Band counts, not the chance of any one fixture.
 
-Cup competitions (European and domestic cups), measured separately, season 2026-27 (1848 finished ties): 3+ goals in High 40 of 58, Medium 133 of 222, trump card 2 of 3, rejected 920 of 1565. Cup ties are outside the 14-league benchmark; treat cup selections with that in mind.
+Cup competitions (European and domestic cups), measured separately, season 2026-27 (1848 finished ties): 3+ goals in High 37 of 55, Medium 133 of 217, trump card 2 of 3, rejected 923 of 1573. Cup ties are outside the 14-league benchmark; treat cup selections with that in mind.
 
-BTTS model bands, same fixtures: High 143 of 221, Medium 992 of 1756, Low 126 of 210 had both teams score.
+BTTS model bands, same fixtures: High 134 of 210, Medium 1005 of 1774, Low 123 of 205 had both teams score.
 
 | | hit 3+ | rate | 95% range |
 |---|---|---|---|
-| Selected (all) | 333 of 503 | 66% | 62 to 70% |
+| Selected (all) | 333 of 504 | 66% | 62 to 70% |
 | High (model, excluding trump card) | 70 of 105 | 67% | 57 to 75% |
 | Trump card (Rob's rule, scored on its own) | 0 of 3 | 0% | 0 to 56% |
-| Medium | 263 of 395 | 67% | 62 to 71% |
-| Rejected | 578 of 1010 | 57% | 54 to 60% |
+| Medium | 263 of 396 | 66% | 62 to 71% |
+| Rejected | 578 of 1011 | 57% | 54 to 60% |
 | Castle rule (Rob's rule, rejected for 3+ clean sheets; what they would have hit) | 0 | - | - |
 
-BTTS: YES predictions correct 105 of 175; NO predictions correct 597 of 1338.
+BTTS: YES predictions correct 105 of 175; NO predictions correct 598 of 1340.
 
 ## By competition (selected)
 
@@ -58,13 +58,13 @@ BTTS: YES predictions correct 105 of 175; NO predictions correct 597 of 1338.
 | Serie A | 5 | 7 | 71% |
 | Southern Premier Central | 11 | 14 | 79% |
 | Southern Premier South | 15 | 28 | 54% |
-| Super Lig | 10 | 15 | 67% |
+| Super Lig | 10 | 16 | 62% |
 
 ## Patterns (selected)
 
 | | hit 3+ | rate | 95% range |
 |---|---|---|---|
-| both attacks 3 of 5+ | 120 of 173 | 69% | 62 to 76% |
+| both attacks 3 of 5+ | 120 of 174 | 69% | 62 to 75% |
 | one attack 3 of 5+ | 154 of 242 | 64% | 57 to 69% |
 | neither | 59 of 88 | 67% | 57 to 76% |
 
@@ -74,7 +74,7 @@ By home scored 2+:
 |   1 of 5 | 34 of 55 | 62% | 49 to 73% |
 |   2 of 5 | 63 of 95 | 66% | 56 to 75% |
 |   3 of 5 | 121 of 166 | 73% | 66 to 79% |
-|   4 of 5 | 74 of 128 | 58% | 49 to 66% |
+|   4 of 5 | 74 of 129 | 57% | 49 to 66% |
 |   5 of 5 | 28 of 40 | 70% | 55 to 82% |
 
 By away scored 2+:
@@ -83,7 +83,7 @@ By away scored 2+:
 |   1 of 5 | 50 of 78 | 64% | 53 to 74% |
 |   2 of 5 | 91 of 144 | 63% | 55 to 71% |
 |   3 of 5 | 93 of 128 | 73% | 64 to 80% |
-|   4 of 5 | 56 of 92 | 61% | 51 to 70% |
+|   4 of 5 | 56 of 93 | 60% | 50 to 70% |
 |   5 of 5 | 22 of 34 | 65% | 48 to 79% |
 
 By home let in 2+:
@@ -91,14 +91,14 @@ By home let in 2+:
 |   0 of 5 | 25 of 40 | 62% | 47 to 76% |
 |   1 of 5 | 68 of 102 | 67% | 57 to 75% |
 |   2 of 5 | 114 of 166 | 69% | 61 to 75% |
-|   3 of 5 | 90 of 135 | 67% | 58 to 74% |
+|   3 of 5 | 90 of 136 | 66% | 58 to 74% |
 |   4 of 5 | 28 of 48 | 58% | 44 to 71% |
 |   5 of 5 | 8 of 12 | 67% | 39 to 86% |
 
 By away let in 2+:
 
 |   0 of 5 | 16 of 22 | 73% | 52 to 87% |
-|   1 of 5 | 56 of 92 | 61% | 51 to 70% |
+|   1 of 5 | 56 of 93 | 60% | 50 to 70% |
 |   2 of 5 | 117 of 166 | 70% | 63 to 77% |
 |   3 of 5 | 88 of 135 | 65% | 57 to 73% |
 |   4 of 5 | 42 of 66 | 64% | 52 to 74% |
@@ -119,6 +119,7 @@ By away let in 2+:
 | midweek_20261109_1342 | 1 | 3 |
 | midweek_20261116_2225 | 1 | 3 |
 | midweek_20261123_1207 | 32 | 51 |
+| midweek_20261130_1231 | 0 | 1 |
 | range_20261119_1331 | 31 | 44 |
 | range_20261126_1627 | 30 | 43 |
 | weekend_20261029_0917 | 72 | 113 |
@@ -146,3 +147,44 @@ By away let in 2+:
 - Peterborough v Oxford United (League One, Sat 14 Nov 15:00) fixture_id 1564409
 - South Shields v Harborough Town (National League North, Tue 17 Nov 19:45) fixture_id 1587846
 - Harrogate Town v Yeovil Town (National League, Sat 28 Nov 15:00) fixture_id 1585374
+- Aston Villa v Everton (Premier League, Wed 02 Dec 20:15) fixture_id 1557487
+- Bournemouth v Brighton (Premier League, Wed 02 Dec 20:15) fixture_id 1557488
+- Brentford v Arsenal (Premier League, Wed 02 Dec 20:15) fixture_id 1557489
+- Chelsea v Crystal Palace (Premier League, Wed 02 Dec 19:30) fixture_id 1557490
+- Coventry v Ipswich (Premier League, Tue 01 Dec 20:00) fixture_id 1557491
+- Hull City v Nottingham Forest (Premier League, Wed 02 Dec 19:30) fixture_id 1557492
+- Liverpool v Sunderland (Premier League, Wed 02 Dec 19:30) fixture_id 1557493
+- Manchester City v Leeds (Premier League, Wed 02 Dec 19:30) fixture_id 1557494
+- Newcastle v Manchester United (Premier League, Wed 02 Dec 20:15) fixture_id 1557495
+- Tottenham v Fulham (Premier League, Thu 03 Dec 20:00) fixture_id 1557496
+- Sheffield Utd v West Ham (Championship, Fri 04 Dec 20:00) fixture_id 1563307
+- Barnsley v Wycombe (League One, Tue 01 Dec 19:45) fixture_id 1564439
+- Blackpool v Luton (League One, Tue 01 Dec 19:45) fixture_id 1564440
+- Bradford v Milton Keynes Dons (League One, Tue 01 Dec 19:45) fixture_id 1564441
+- Burton Albion v Wigan (League One, Tue 01 Dec 19:45) fixture_id 1564442
+- Cambridge United v Leicester (League One, Tue 01 Dec 19:45) fixture_id 1564443
+- Huddersfield v Stevenage (League One, Tue 01 Dec 19:45) fixture_id 1564444
+- Leyton Orient v Peterborough (League One, Tue 01 Dec 19:00) fixture_id 1564445
+- Mansfield Town v Stockport County (League One, Tue 01 Dec 19:45) fixture_id 1564446
+- Notts County v AFC Wimbledon (League One, Tue 01 Dec 19:45) fixture_id 1564447
+- Oxford United v Sheffield Wednesday (League One, Tue 01 Dec 19:45) fixture_id 1564448
+- Plymouth v Bromley (League One, Tue 01 Dec 19:45) fixture_id 1564449
+- Reading v Doncaster (League One, Tue 01 Dec 20:00) fixture_id 1564450
+- Accrington ST v Crewe (League Two, Tue 01 Dec 19:45) fixture_id 1563887
+- Barnet v Rotherham (League Two, Tue 01 Dec 19:45) fixture_id 1563888
+- Cheltenham v Rochdale (League Two, Tue 01 Dec 19:45) fixture_id 1563889
+- Chesterfield v Exeter City (League Two, Tue 01 Dec 19:45) fixture_id 1563890
+- Crawley Town v Port Vale (League Two, Tue 01 Dec 19:45) fixture_id 1563891
+- Gillingham v Swindon Town (League Two, Tue 01 Dec 19:45) fixture_id 1563892
+- Grimsby v Colchester (League Two, Tue 01 Dec 19:45) fixture_id 1563893
+- Newport County v Walsall (League Two, Tue 01 Dec 19:45) fixture_id 1563894
+- Northampton v Fleetwood Town (League Two, Tue 01 Dec 19:45) fixture_id 1563895
+- Oldham v Bristol Rovers (League Two, Tue 01 Dec 19:45) fixture_id 1563896
+- Tranmere v Salford City (League Two, Tue 01 Dec 19:45) fixture_id 1563897
+- York v Shrewsbury (League Two, Tue 01 Dec 19:45) fixture_id 1563898
+- Wealdstone v Woking (National League, Fri 04 Dec 19:45) fixture_id 1585377
+- Harborough Town v Radcliffe (National League North, Tue 01 Dec 19:45) fixture_id 1587889
+- Marine v Bedford Town (National League North, Tue 01 Dec 19:45) fixture_id 1587893
+- Southport v Macclesfield (National League North, Tue 01 Dec 19:45) fixture_id 1587869
+- Wimborne Town v Bradford (FA Cup, Fri 04 Dec 19:30) fixture_id 1649689
+- Wycombe v Milton Keynes Dons (FA Cup, Fri 04 Dec 19:45) fixture_id 1649690

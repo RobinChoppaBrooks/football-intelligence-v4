@@ -1,43 +1,43 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "season": "2026-27",
- "fixtures": 2187,
+ "fixtures": 2189,
  "scope": "every finished league fixture in Rob's 14 leagues, season 2026-27, classified as production does",
  "why_this_window": "only clean out-of-sample season: model trained on 2023-24 and 2024-25, cut points chosen on 2025-26",
  "over25": {
   "High": {
-   "hits": 100,
-   "n": 148
+   "hits": 99,
+   "n": 146
   },
   "Medium": {
-   "hits": 206,
-   "n": 323
+   "hits": 209,
+   "n": 329
   },
   "Trump card": {
    "hits": 3,
    "n": 5
   },
   "rejected": {
-   "hits": 947,
-   "n": 1711
+   "hits": 945,
+   "n": 1709
   },
   "Selected (High, Medium, Trump card)": {
-   "hits": 309,
-   "n": 476
+   "hits": 311,
+   "n": 480
   }
  },
  "btts": {
   "High band": {
-   "hits": 143,
-   "n": 221
+   "hits": 134,
+   "n": 210
   },
   "Medium band": {
-   "hits": 992,
-   "n": 1756
+   "hits": 1005,
+   "n": 1774
   },
   "Low band": {
-   "hits": 126,
-   "n": 210
+   "hits": 123,
+   "n": 205
   }
  },
  "note": "classified with information up to each kick-off; a live run uses information up to the run, so a few fixtures sit either side of a line differently",
@@ -47,37 +47,37 @@
   "scope": "every finished fixture of season 2026-27 in the cup competitions of config/competitions.json (Champions, Europa and Conference League and the domestic cups; qualifiers and early rounds included), same rules; a side with fewer than 3 domestic league games is rejected",
   "over25": {
    "High": {
-    "hits": 40,
-    "n": 58
+    "hits": 37,
+    "n": 55
    },
    "Medium": {
     "hits": 133,
-    "n": 222
+    "n": 217
    },
    "Trump card": {
     "hits": 2,
     "n": 3
    },
    "rejected": {
-    "hits": 920,
-    "n": 1565
+    "hits": 923,
+    "n": 1573
    },
    "Selected (High, Medium, Trump card)": {
-    "hits": 175,
-    "n": 283
+    "hits": 172,
+    "n": 275
    }
   },
   "btts": {
    "High band": {
-    "hits": 62,
-    "n": 106
+    "hits": 55,
+    "n": 96
    },
    "Medium band": {
-    "hits": 839,
-    "n": 1667
+    "hits": 849,
+    "n": 1677
    },
    "Low band": {
-    "hits": 43,
+    "hits": 40,
     "n": 75
    }
   }

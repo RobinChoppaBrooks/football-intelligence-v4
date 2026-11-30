@@ -6,20 +6,20 @@ Groups are fixed before kick-off in reports/research_groups/<run_id>.csv and nev
 
 | group | fixtures evaluated | over 2.5 | under 2.5 | hit rate | 95% range | not yet played |
 |---|---|---|---|---|---|---|
-| A. Official High | 165 | 110 | 55 | 67% | 59 to 73% | 0 |
-| B. Official Medium (incl. report Weak) | 472 | 311 | 161 | 66% | 61 to 70% | 7 |
-| C. Top 10 rejected by model score | 170 | 97 | 73 | 57% | 50 to 64% | 0 |
-| D. EXPERIMENTAL open-game category A | 466 | 297 | 169 | 64% | 59 to 68% | 7 |
-| E. All eligible fixtures (baseline) | 2028 | 1194 | 834 | 59% | 57 to 61% | 12 |
+| A. Official High | 165 | 110 | 55 | 67% | 59 to 73% | 5 |
+| B. Official Medium (incl. report Weak) | 473 | 311 | 162 | 66% | 61 to 70% | 18 |
+| C. Top 10 rejected by model score | 170 | 97 | 73 | 57% | 50 to 64% | 10 |
+| D. EXPERIMENTAL open-game category A | 466 | 297 | 169 | 64% | 59 to 68% | 29 |
+| E. All eligible fixtures (baseline) | 2030 | 1194 | 836 | 59% | 57 to 61% | 145 |
 
-Official selections combined (A + B): 421 of 637 completed fixtures over 2.5. Groups C and D are research candidates, never selections; compare them with this line.
+Official selections combined (A + B): 421 of 638 completed fixtures over 2.5. Groups C and D are research candidates, never selections; compare them with this line.
 
 ## Overlap (completed fixtures in both groups)
 
 | | A | B | C | D |
 |---|---|---|---|---|
 | A | 165 | 0 | 0 | 63 |
-| B | 0 | 472 | 0 | 117 |
+| B | 0 | 473 | 0 | 117 |
 | C | 0 | 0 | 170 | 9 |
 | D | 63 | 117 | 9 | 466 |
 
@@ -108,6 +108,16 @@ Open-game category A games that went over 2.5: 297. Both teams scored in 240; on
 | C. Top 10 rejected by model score | 10 | 3 | 7 | 30% | 11 to 60% | 0 |
 | D. EXPERIMENTAL open-game category A | 25 | 14 | 11 | 56% | 37 to 73% | 0 |
 | E. All eligible fixtures (baseline) | 120 | 66 | 54 | 55% | 46 to 64% | 1 |
+
+### midweek_20261130_1231
+
+| group | fixtures evaluated | over 2.5 | under 2.5 | hit rate | 95% range | not yet played |
+|---|---|---|---|---|---|---|
+| A. Official High | 0 | 0 | 0 | - | - | 5 |
+| B. Official Medium (incl. report Weak) | 1 | 0 | 1 | 0% | 0 to 79% | 11 |
+| C. Top 10 rejected by model score | 0 | 0 | 0 | - | - | 10 |
+| D. EXPERIMENTAL open-game category A | 0 | 0 | 0 | - | - | 22 |
+| E. All eligible fixtures (baseline) | 2 | 0 | 2 | 0% | 0 to 66% | 133 |
 
 ### range_20261119_1331
 
@@ -387,6 +397,38 @@ Open-game category A games that went over 2.5: 297. Both teams scored in 240; on
 | midweek_20261124_0010 | D | Darlington 1883 v Southport | rejected 0.543 | 2-1 | over | Tue 24 Nov 19:45 |
 | midweek_20261124_0010 | D | Charlton v Lincoln | rejected 0.542 | 4-0 | over | Tue 24 Nov 19:45 |
 | midweek_20261124_0010 | D | Port Vale v Northampton | rejected 0.541 | 1-1 | under | Tue 24 Nov 19:45 |
+| midweek_20261130_1231 | C1 | Heerenveen v De Treffers | rejected 0.677 | - | not played | Wed 02 Dec 17:45 |
+| midweek_20261130_1231 | C2 | Amed v Karsiyaka | rejected 0.676 | - | not played | Wed 02 Dec 17:30 |
+| midweek_20261130_1231 | D | Telstar v Groningen | High 0.662 | - | not played | Fri 04 Dec 19:00 |
+| midweek_20261130_1231 | C3 | Eyüpspor v Muş Sport Klübü | rejected 0.661 | - | not played | Thu 03 Dec 12:30 |
+| midweek_20261130_1231 | C4 | VfB Stuttgart v Dynamo Dresden | rejected 0.656 | - | not played | Tue 01 Dec 17:00 |
+| midweek_20261130_1231 | C5 | Almere City FC v Vvsb | rejected 0.654 | - | not played | Tue 01 Dec 19:00 |
+| midweek_20261130_1231 | C6 | NAC Breda v SC Genemuiden | rejected 0.654 | - | not played | Tue 01 Dec 19:00 |
+| midweek_20261130_1231 | C7 | FC Eindhoven v Quick Boys | rejected 0.654 | - | not played | Wed 02 Dec 19:00 |
+| midweek_20261130_1231 | C8 | GO Ahead Eagles v FC OSS | rejected 0.654 | - | not played | Tue 01 Dec 20:00 |
+| midweek_20261130_1231 | C9 | Roda v RKAV Volendam | rejected 0.654 | - | not played | Thu 03 Dec 19:00 |
+| midweek_20261130_1231 | C10 | AFC Amsterdam v Purmersteijn | rejected 0.654 | - | not played | Tue 01 Dec 19:00 |
+| midweek_20261130_1231 | D | Willem II v Excelsior | High 0.647 | - | not played | Tue 01 Dec 19:00 |
+| midweek_20261130_1231 | D | Rangers v Dundee Utd | High 0.635 | - | not played | Wed 02 Dec 19:45 |
+| midweek_20261130_1231 | D | ST Johnstone v ST Mirren | Medium 0.627 | - | not played | Wed 02 Dec 19:45 |
+| midweek_20261130_1231 | D | Dundee v Celtic | Medium 0.625 | - | not played | Wed 02 Dec 19:45 |
+| midweek_20261130_1231 | D | Wealdstone v Woking | Medium 0.613 | - | not played | Fri 04 Dec 19:45 |
+| midweek_20261130_1231 | D | Wycombe v Milton Keynes Dons | Medium 0.606 | - | not played | Fri 04 Dec 19:45 |
+| midweek_20261130_1231 | D | Kilmarnock v Hibernian | Medium 0.602 | - | not played | Wed 02 Dec 19:45 |
+| midweek_20261130_1231 | D | Grimsby v Colchester | Medium 0.585 | - | not played | Tue 01 Dec 19:45 |
+| midweek_20261130_1231 | D | Leyton Orient v Peterborough | rejected 0.577 | - | not played | Tue 01 Dec 19:00 |
+| midweek_20261130_1231 | D | Sheffield Utd v West Ham | rejected 0.567 | - | not played | Fri 04 Dec 20:00 |
+| midweek_20261130_1231 | D | Accrington ST v Crewe | rejected 0.556 | - | not played | Tue 01 Dec 19:45 |
+| midweek_20261130_1231 | D | Coventry v Ipswich | rejected 0.552 | - | not played | Tue 01 Dec 20:00 |
+| midweek_20261130_1231 | D | Hull City v Nottingham Forest | rejected 0.546 | - | not played | Wed 02 Dec 19:30 |
+| midweek_20261130_1231 | D | Gillingham v Swindon Town | rejected 0.540 | - | not played | Tue 01 Dec 19:45 |
+| midweek_20261130_1231 | D | Chelsea v Crystal Palace | rejected 0.539 | - | not played | Wed 02 Dec 19:30 |
+| midweek_20261130_1231 | D | Aston Villa v Everton | rejected 0.538 | - | not played | Wed 02 Dec 20:15 |
+| midweek_20261130_1231 | D | Burton Albion v Wigan | rejected 0.535 | - | not played | Tue 01 Dec 19:45 |
+| midweek_20261130_1231 | D | Northampton v Fleetwood Town | rejected 0.534 | - | not played | Tue 01 Dec 19:45 |
+| midweek_20261130_1231 | D | Barnsley v Wycombe | rejected 0.528 | - | not played | Tue 01 Dec 19:45 |
+| midweek_20261130_1231 | D | Harborough Town v Radcliffe | rejected 0.527 | - | not played | Tue 01 Dec 19:45 |
+| midweek_20261130_1231 | D | Plymouth v Bromley | rejected 0.514 | - | not played | Tue 01 Dec 19:45 |
 | range_20261119_1331 | D | Ajax v ADO Den Haag | High 0.670 | 3-0 | over | Sun 22 Nov 13:30 |
 | range_20261119_1331 | D | Sparta Rotterdam v AZ Alkmaar | High 0.667 | 1-5 | over | Sun 22 Nov 13:30 |
 | range_20261119_1331 | D | FC Augsburg v FSV Mainz 05 | High 0.660 | 3-1 | over | Sun 22 Nov 14:30 |

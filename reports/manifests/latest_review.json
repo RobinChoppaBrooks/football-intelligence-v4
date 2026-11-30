@@ -1,44 +1,44 @@
 {
  "manifest_version": 1,
- "run_id": "review_20261130_0832",
+ "run_id": "review_20261130_2136",
  "mode": "review",
  "model_version": "v4",
- "created_at_utc": "2026-11-30 08:32:32",
- "created_at_london": "2026-11-30 08:32:32 GMT",
- "git_commit": "e5f472e9e4b843763a109977ecbb4fba303b12d9",
+ "created_at_utc": "2026-11-30 21:36:35",
+ "created_at_london": "2026-11-30 21:36:35 GMT",
+ "git_commit": "fcfea6c2d1df965ef5a99013c1e2a1e2c9cc4f51",
  "fixture_window": {},
  "completion": {
   "status": "ok",
-  "start_london": "2026-11-30 08:32:30",
-  "finish_london": "2026-11-30 08:32:31",
-  "message": "981 results added"
+  "start_london": "2026-11-30 21:36:34",
+  "finish_london": "2026-11-30 21:36:34",
+  "message": "2 results added"
  },
  "model_files": {
   "bands_model_pkl": "f48986cb2d94008a",
   "btts_model_pkl": "56cb8dcb47618aca"
  },
  "database": {
-  "max_finished_kickoff_utc": "2027-05-22T15:00:00+00:00",
-  "finished_matches": 69894,
-  "scheduled_matches": 7206,
+  "max_finished_kickoff_utc": "2026-11-30T18:00:00+00:00",
+  "finished_matches": 69906,
+  "scheduled_matches": 7204,
   "scored_but_not_finished": 17
  },
  "counts": {},
  "report_files": [
   {
    "path": "reports/performance/performance_2026-11-30.md",
-   "bytes": 6198,
-   "sha256_16": "50e3faf49e6face8"
+   "bytes": 9435,
+   "sha256_16": "9d9358adbe7eb4d4"
   },
   {
    "path": "data/results/results_log.csv",
-   "bytes": 189771,
-   "sha256_16": "36b8a7882c897a7b"
+   "bytes": 189893,
+   "sha256_16": "62e9fbe057003bfd"
   },
   {
    "path": "data/predictions/predictions_log.csv",
-   "bytes": 1962157,
-   "sha256_16": "d406ed2c9a979634"
+   "bytes": 2052835,
+   "sha256_16": "d813035bc8daa067"
   }
  ],
  "missing_files": [],
