@@ -1,35 +1,35 @@
 {
  "manifest_version": 1,
- "run_id": "midweek_20261130_1231",
+ "run_id": "midweek_20261201_0250",
  "mode": "midweek",
  "model_version": "v4",
- "created_at_utc": "2026-11-30 12:35:07",
- "created_at_london": "2026-11-30 12:35:07 GMT",
- "git_commit": "e9951d47f63d1593d4e52b1e7d46045acb7e8d6a",
+ "created_at_utc": "2026-12-01 02:54:11",
+ "created_at_london": "2026-12-01 02:54:11 GMT",
+ "git_commit": "f14407580b454e995d84162a47c0c58cc672cd13",
  "fixture_window": {
-  "text": "Mon 30 Nov 2026 to Fri 04 Dec 2026"
+  "text": "Tue 01 Dec 2026 to Fri 04 Dec 2026"
  },
  "completion": {
   "status": "ok",
-  "start_london": "2026-11-30 12:31:41",
-  "finish_london": "2026-11-30 12:34:57",
-  "message": "{\"english\": \"41 analysed, 4 selected, 0 flagged\", \"european\": \"94 analysed, 13 selected, 0 flagged\"}"
+  "start_london": "2026-12-01 02:50:00",
+  "finish_london": "2026-12-01 02:54:02",
+  "message": "{\"english\": \"41 analysed, 4 selected, 0 flagged\", \"european\": \"89 analysed, 12 selected, 0 flagged\"}"
  },
  "model_files": {
   "bands_model_pkl": "f48986cb2d94008a",
   "btts_model_pkl": "56cb8dcb47618aca"
  },
  "database": {
-  "max_finished_kickoff_utc": "2026-11-29T20:30:00+00:00",
-  "finished_matches": 69894,
-  "scheduled_matches": 7204,
+  "max_finished_kickoff_utc": "2026-11-30T20:15:00+00:00",
+  "finished_matches": 69911,
+  "scheduled_matches": 7206,
   "scored_but_not_finished": 17
  },
  "counts": {
-  "fixtures": 135,
+  "fixtures": 130,
   "by_classification": {
-   "rejected": 118,
-   "Medium": 12,
+   "rejected": 114,
+   "Medium": 11,
    "High": 5
   },
   "btts_yes": 8,
@@ -37,67 +37,67 @@
  },
  "report_files": [
   {
-   "path": "reports/midweek/2026-11-30/english_2026-11-30.pdf",
-   "bytes": 75230,
-   "sha256_16": "35c970be75b49e00"
+   "path": "reports/midweek/2026-12-01/english_2026-12-01.pdf",
+   "bytes": 75180,
+   "sha256_16": "e27c825983cc5e25"
   },
   {
-   "path": "reports/midweek/2026-11-30/english_2026-11-30.csv",
+   "path": "reports/midweek/2026-12-01/english_2026-12-01.csv",
    "bytes": 22853,
    "sha256_16": "05a5c80cb4e312f9"
   },
   {
-   "path": "reports/midweek/2026-11-30/european_2026-11-30.pdf",
-   "bytes": 113570,
-   "sha256_16": "6b53eead37f0527b"
+   "path": "reports/midweek/2026-12-01/european_2026-12-01.pdf",
+   "bytes": 110627,
+   "sha256_16": "c824c846169d502b"
   },
   {
-   "path": "reports/midweek/2026-11-30/european_2026-11-30.csv",
-   "bytes": 42553,
-   "sha256_16": "9a8013eda29e2996"
+   "path": "reports/midweek/2026-12-01/european_2026-12-01.csv",
+   "bytes": 39842,
+   "sha256_16": "b0d7b4922b30f9ab"
   },
   {
-   "path": "reports/midweek/2026-11-30/combined_2026-11-30.pdf",
-   "bytes": 134816,
-   "sha256_16": "7b1ba14b7cacfc72"
+   "path": "reports/midweek/2026-12-01/combined_2026-12-01.pdf",
+   "bytes": 132724,
+   "sha256_16": "0e12a2a6167dbc43"
   },
   {
-   "path": "reports/midweek/2026-11-30/combined_2026-11-30.csv",
-   "bytes": 65101,
-   "sha256_16": "3bba43a3b51fc749"
+   "path": "reports/midweek/2026-12-01/combined_2026-12-01.csv",
+   "bytes": 62390,
+   "sha256_16": "0e56a2125115bd99"
   },
   {
-   "path": "reports/midweek/2026-11-30/predictions_2026-11-30.json",
-   "bytes": 127611,
-   "sha256_16": "1ca0101c1206f286"
+   "path": "reports/midweek/2026-12-01/predictions_2026-12-01.json",
+   "bytes": 122694,
+   "sha256_16": "0141609f5774641a"
   },
   {
-   "path": "reports/chatgpt_review/chatgpt_review_2026-11-30_midweek.md",
-   "bytes": 26911,
-   "sha256_16": "f40e680270517805"
+   "path": "reports/chatgpt_review/chatgpt_review_2026-12-01_midweek.md",
+   "bytes": 25696,
+   "sha256_16": "4c2cec16f5f62ad5"
   },
   {
-   "path": "reports/btts_audit/2026-11-30/btts_audit_2026-11-30_midweek.csv",
-   "bytes": 63254,
-   "sha256_16": "b9a1be29fe99da3e",
+   "path": "reports/btts_audit/2026-12-01/btts_audit_2026-12-01_midweek.csv",
+   "bytes": 61371,
+   "sha256_16": "7518c325079b0a80",
    "audit": true
   },
   {
-   "path": "reports/btts_audit/2026-11-30/btts_audit_2026-11-30_midweek.json",
-   "bytes": 185387,
-   "sha256_16": "a30ef351d12fe3ff",
+   "path": "reports/btts_audit/2026-12-01/btts_audit_2026-12-01_midweek.json",
+   "bytes": 178969,
+   "sha256_16": "a71af5552f7017dc",
    "audit": true
   },
   {
-   "path": "reports/chatgpt_review/btts_audit_review_2026-11-30_midweek.md",
-   "bytes": 43780,
-   "sha256_16": "449dc739a3fed3d1",
+   "path": "reports/chatgpt_review/btts_audit_review_2026-12-01_midweek.md",
+   "bytes": 44257,
+   "sha256_16": "d3185ccf0d9e3fb1",
    "audit": true
   },
   {
-   "path": "reports/research_groups/midweek_20261130_1231.csv",
-   "bytes": 221750,
-   "sha256_16": "06cfff12863811f0",
+   "path": "reports/research_groups/midweek_20261201_0250.csv",
+   "bytes": 205561,
+   "sha256_16": "55f826aa79bc089f",
    "research": true
   }
  ],

@@ -1,0 +1,17 @@
+{
+ "run_id": "midweek_20261201_0250",
+ "mode": "midweek",
+ "kind": "report",
+ "subject": "Football V4.1 midweek: Tue 01 Dec to Fri 04 Dec",
+ "to": "robin@facestagram.co.uk",
+ "sent_utc": "2026-12-01 02:54:14",
+ "body": "reports/midweek/2026-12-01/email_2026-12-01_midweek.html",
+ "body_bytes": 95220,
+ "attachments": [
+  "reports/midweek/2026-12-01/combined_2026-12-01.pdf",
+  "reports/chatgpt_review/chatgpt_review_2026-12-01_midweek.md"
+ ],
+ "message_id": "<179609365234.2674.4267577573650619739@football-intelligence-v4>",
+ "dry_run": false,
+ "error": null
+}
