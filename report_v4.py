@@ -28,6 +28,7 @@ ALL = {**LEAGUES, **CUPS, **NONLEAGUE}
 
 ap = argparse.ArgumentParser(); ap.add_argument("pkl"); ap.add_argument("db"); ap.add_argument("out"); ap.add_argument("csv"); ap.add_argument("window")
 ap.add_argument("--flagged", default=None); ap.add_argument("--nofix", default="")
+ap.add_argument("--all-cards", action="store_true", help="display only (Rob, 2 Dec 2026): draw a card for every fixture in the file, rejected ones included; selection unchanged")
 a = ap.parse_args()
 rows = pickle.load(open(a.pkl, "rb")); c = sqlite3.connect(a.db)
 teams = dict(c.execute("select team_id,name from teams"))
@@ -308,7 +309,7 @@ S += [P("Fixture cards", "h2"), Spacer(1, 1.5 * mm),
         "Shield: clean sheets in the last 5 (grey 0 or 1, amber 2, red 3 or more). KEEPS SCORING: went 2 goals up and then scored again in at least 2 of the last 5 (stored goal times). "
         "TIGHT AND SCORING: both sides scored 2+ in 3 or more of 5 and let in 2+ in 1 or fewer. All display only: none of these changes selection.", "mut"), Spacer(1, 2.5 * mm)]
 order = {n: i for i, n in enumerate(ORDER)}
-cards = sorted([d for d in rows if d["conf"] != "rejected"], key=lambda d: (order.get(d["comp"], 99), _ko.get(d.get("fixture_id"), ""), d["home"]))
+cards = sorted([d for d in rows if a.all_cards or d["conf"] != "rejected"], key=lambda d: (order.get(d["comp"], 99), _ko.get(d.get("fixture_id"), ""), d["home"]))
 cur = None
 for d in cards:
     if d["comp"] != cur: cur = d["comp"]; S += [KeepTogether([P(cur, "h3"), Spacer(1, 1.5 * mm), Card(d)]), Spacer(1, 3 * mm)]
