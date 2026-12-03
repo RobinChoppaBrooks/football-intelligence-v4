@@ -1,0 +1,17 @@
+{
+ "run_id": "range_20261203_1352",
+ "mode": "range",
+ "kind": "report",
+ "subject": "Football V4.1 range: Thu 03 Dec to Sun 06 Dec",
+ "to": "robin@facestagram.co.uk",
+ "sent_utc": "2026-12-03 13:54:46",
+ "body": "reports/range/2026-12-03/email_2026-12-03_range.html",
+ "body_bytes": 159264,
+ "attachments": [
+  "reports/range/2026-12-03/combined_2026-12-03.pdf",
+  "reports/chatgpt_review/chatgpt_review_2026-12-03_range.md"
+ ],
+ "message_id": "<179630608384.2379.15305504191636602585@football-intelligence-v4>",
+ "dry_run": false,
+ "error": null
+}

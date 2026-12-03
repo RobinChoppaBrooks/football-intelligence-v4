@@ -1,113 +1,114 @@
 {
  "manifest_version": 1,
- "run_id": "range_20261202_0932",
+ "run_id": "range_20261203_1352",
  "mode": "range",
  "model_version": "v4",
- "created_at_utc": "2026-12-02 09:36:17",
- "created_at_london": "2026-12-02 09:36:17 GMT",
- "git_commit": "fc4e301df13c3c8d3a7b1092bdbd0ceaf8603334",
+ "created_at_utc": "2026-12-03 13:54:43",
+ "created_at_london": "2026-12-03 13:54:43 GMT",
+ "git_commit": "80e71d238a192910e81499cf822ea2fd5ce82e22",
  "fixture_window": {
-  "text": "Wed 02 Dec 2026 to Sun 06 Dec 2026"
+  "text": "Thu 03 Dec 2026 to Sun 06 Dec 2026"
  },
  "completion": {
   "status": "ok",
-  "start_london": "2026-12-02 09:32:49",
-  "finish_london": "2026-12-02 09:35:50",
-  "message": "{\"english\": \"82 analysed, 20 selected, 3 flagged\", \"european\": \"120 analysed, 41 selected, 0 flagged\"}"
+  "start_london": "2026-12-03 13:52:12",
+  "finish_london": "2026-12-03 13:54:17",
+  "message": "{\"english\": \"75 analysed, 20 selected, 2 flagged\", \"european\": \"76 analysed, 33 selected, 2 flagged\"}"
  },
  "model_files": {
   "bands_model_pkl": "f48986cb2d94008a",
   "btts_model_pkl": "56cb8dcb47618aca"
  },
  "database": {
-  "max_finished_kickoff_utc": "2026-12-01T20:00:00+00:00",
-  "finished_matches": 69977,
-  "scheduled_matches": 7170,
-  "scored_but_not_finished": 17
+  "max_finished_kickoff_utc": "2026-12-03T10:00:00+00:00",
+  "finished_matches": 70033,
+  "scheduled_matches": 7114,
+  "scored_but_not_finished": 18
  },
  "counts": {
-  "fixtures": 202,
+  "fixtures": 151,
   "by_classification": {
-   "rejected": 141,
-   "Medium": 43,
-   "High": 18
+   "rejected": 98,
+   "Medium": 40,
+   "High": 13
   },
-  "btts_yes": 26,
-  "competitions": 20
+  "btts_yes": 21,
+  "competitions": 19
  },
  "report_files": [
   {
-   "path": "reports/range/2026-12-02/english_2026-12-02.pdf",
-   "bytes": 138253,
-   "sha256_16": "dc8b0cb9b0977cf5"
+   "path": "reports/range/2026-12-03/english_2026-12-03.pdf",
+   "bytes": 137796,
+   "sha256_16": "ab42a5271e1fb143"
   },
   {
-   "path": "reports/range/2026-12-02/english_2026-12-02.csv",
-   "bytes": 44367,
-   "sha256_16": "4f690d676add7127"
+   "path": "reports/range/2026-12-03/english_2026-12-03.csv",
+   "bytes": 40359,
+   "sha256_16": "d9a79400f331f02e"
   },
   {
-   "path": "reports/range/2026-12-02/european_2026-12-02.pdf",
-   "bytes": 220885,
-   "sha256_16": "b27aa30c1d2fb60c"
+   "path": "reports/range/2026-12-03/european_2026-12-03.pdf",
+   "bytes": 185894,
+   "sha256_16": "d9b2f2391b827e43"
   },
   {
-   "path": "reports/range/2026-12-02/european_2026-12-02.csv",
-   "bytes": 57071,
-   "sha256_16": "de2749b36fd95112"
+   "path": "reports/range/2026-12-03/european_2026-12-03.csv",
+   "bytes": 37720,
+   "sha256_16": "9115d07d6d8e30d0"
   },
   {
-   "path": "reports/range/2026-12-02/combined_2026-12-02.pdf",
-   "bytes": 305334,
-   "sha256_16": "b2e050d9093adaf9"
+   "path": "reports/range/2026-12-03/combined_2026-12-03.pdf",
+   "bytes": 268846,
+   "sha256_16": "b180f9e98700a009"
   },
   {
-   "path": "reports/range/2026-12-02/combined_2026-12-02.csv",
-   "bytes": 101133,
-   "sha256_16": "05766342ba8f4499"
+   "path": "reports/range/2026-12-03/combined_2026-12-03.csv",
+   "bytes": 77774,
+   "sha256_16": "253374bf2c1cead7"
   },
   {
-   "path": "reports/range/2026-12-02/predictions_2026-12-02.json",
-   "bytes": 194428,
-   "sha256_16": "cda338c0234c2b0a"
+   "path": "reports/range/2026-12-03/predictions_2026-12-03.json",
+   "bytes": 146627,
+   "sha256_16": "ecfe03fe7d32ce43"
   },
   {
-   "path": "reports/chatgpt_review/chatgpt_review_2026-12-02_range.md",
-   "bytes": 69822,
-   "sha256_16": "24364f4f149859e5"
+   "path": "reports/chatgpt_review/chatgpt_review_2026-12-03_range.md",
+   "bytes": 59071,
+   "sha256_16": "ec55de664f5f0121"
   },
   {
-   "path": "reports/btts_audit/2026-12-02/btts_audit_2026-12-02_range.csv",
-   "bytes": 101906,
-   "sha256_16": "47a05ce7a12cf935",
+   "path": "reports/btts_audit/2026-12-03/btts_audit_2026-12-03_range.csv",
+   "bytes": 79495,
+   "sha256_16": "2c29726bc3e26de7",
    "audit": true
   },
   {
-   "path": "reports/btts_audit/2026-12-02/btts_audit_2026-12-02_range.json",
-   "bytes": 284382,
-   "sha256_16": "0fe7320c1fe78b71",
+   "path": "reports/btts_audit/2026-12-03/btts_audit_2026-12-03_range.json",
+   "bytes": 215755,
+   "sha256_16": "1f3af7e31f203744",
    "audit": true
   },
   {
-   "path": "reports/chatgpt_review/btts_audit_review_2026-12-02_range.md",
-   "bytes": 83229,
-   "sha256_16": "7f722998b9575d99",
+   "path": "reports/chatgpt_review/btts_audit_review_2026-12-03_range.md",
+   "bytes": 69974,
+   "sha256_16": "033b7149ba64fc56",
    "audit": true
   },
   {
-   "path": "reports/research_groups/range_20261202_0932.csv",
-   "bytes": 496816,
-   "sha256_16": "ce213a7ccb395df8",
+   "path": "reports/research_groups/range_20261203_1352.csv",
+   "bytes": 432198,
+   "sha256_16": "e9bce76a1301a1fe",
    "research": true
   }
  ],
  "missing_files": [],
  "data_quality_warnings": [
-  "3 english fixtures postponed/other status, not analysed (see flagged_english.csv)",
+  "2 english fixtures postponed/other status, not analysed (see flagged_english.csv)",
   "english competitions with no fixtures: EFL Cup",
-  "european competitions with no fixtures: Scottish Cup, Scottish League Cup, Champions League, Europa League, Conference League, Coupe de France, Taca de Portugal",
-  "44 fixtures with fewer than five league games for a side",
-  "17 matches in the database carry a score but are not FT/AET/PEN (abandoned, awarded or cancelled); neither the card nor the model counts them as results since 29 Oct"
+  "2 european fixtures postponed/other status, not analysed (see flagged_european.csv)",
+  "european competitions with no fixtures: Scottish Cup, Scottish League Cup, Champions League, Europa League, Conference League, DFB Pokal, Coupe de France, Taca de Portugal",
+  "11 fixtures with fewer than five league games for a side",
+  "18 matches in the database carry a score but are not FT/AET/PEN (abandoned, awarded or cancelled); neither the card nor the model counts them as results since 29 Oct"
  ],
  "complete": true
 }
