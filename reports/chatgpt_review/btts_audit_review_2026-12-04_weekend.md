@@ -1,6 +1,6 @@
-# BTTS audit review: weekend_20261204_0701
+# BTTS audit review: weekend_20261204_1538
 
-Audit version btts_audit_v1, created 2026-12-04 07:06 UTC. Production outputs for this run are unchanged; this file is a second, independent reading of the same evidence.
+Audit version btts_audit_v1, created 2026-12-04 15:40 UTC. Production outputs for this run are unchanged; this file is a second, independent reading of the same evidence.
 Fixtures: 121. Flags: none 82, moderate 19, mild 14, note 6.
 
 How to read: the production BTTS verdict is a hand rule (YES exactly when the goal pattern is 'Both teams contribute', which needs an Over 2.5 route for each side).

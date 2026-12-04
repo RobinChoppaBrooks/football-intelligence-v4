@@ -1,18 +1,18 @@
 {
  "manifest_version": 1,
- "run_id": "weekend_20261204_0701",
+ "run_id": "weekend_20261204_1538",
  "mode": "weekend",
  "model_version": "v4",
- "created_at_utc": "2026-12-04 07:06:52",
- "created_at_london": "2026-12-04 07:06:52 GMT",
- "git_commit": "c741c168a1593768eede5be9bb25dab27a537c33",
+ "created_at_utc": "2026-12-04 15:41:35",
+ "created_at_london": "2026-12-04 15:41:35 GMT",
+ "git_commit": "acdeff56878d647e41ea24c6aee9dceddbcf7e55",
  "fixture_window": {
   "text": "Sat 05 Dec 2026 to Sun 06 Dec 2026"
  },
  "completion": {
   "status": "ok",
-  "start_london": "2026-12-04 07:01:54",
-  "finish_london": "2026-12-04 07:05:59",
+  "start_london": "2026-12-04 15:38:03",
+  "finish_london": "2026-12-04 15:40:31",
   "message": "{\"english\": \"70 analysed, 18 selected, 0 flagged\", \"european\": \"51 analysed, 26 selected, 0 flagged\"}"
  },
  "model_files": {
@@ -20,9 +20,9 @@
   "btts_model_pkl": "56cb8dcb47618aca"
  },
  "database": {
-  "max_finished_kickoff_utc": "2026-12-03T20:00:00+00:00",
-  "finished_matches": 70056,
-  "scheduled_matches": 7096,
+  "max_finished_kickoff_utc": "2026-12-04T10:30:00+00:00",
+  "finished_matches": 70057,
+  "scheduled_matches": 7093,
   "scored_but_not_finished": 18
  },
  "counts": {
@@ -39,7 +39,7 @@
   {
    "path": "reports/weekend/2026-12-04/english_2026-12-04.pdf",
    "bytes": 129667,
-   "sha256_16": "dd175228ef0784d5"
+   "sha256_16": "a7473182bf621797"
   },
   {
    "path": "reports/weekend/2026-12-04/english_2026-12-04.csv",
@@ -49,7 +49,7 @@
   {
    "path": "reports/weekend/2026-12-04/european_2026-12-04.pdf",
    "bytes": 160059,
-   "sha256_16": "0c64d585261c0a4a"
+   "sha256_16": "9ef24ab73904b9b8"
   },
   {
    "path": "reports/weekend/2026-12-04/european_2026-12-04.csv",
@@ -59,7 +59,7 @@
   {
    "path": "reports/weekend/2026-12-04/combined_2026-12-04.pdf",
    "bytes": 233810,
-   "sha256_16": "a817131488ee7ecc"
+   "sha256_16": "629ee7f2800c8c5e"
   },
   {
    "path": "reports/weekend/2026-12-04/combined_2026-12-04.csv",
@@ -69,35 +69,35 @@
   {
    "path": "reports/weekend/2026-12-04/predictions_2026-12-04.json",
    "bytes": 118720,
-   "sha256_16": "adb4dbfeef25cefc"
+   "sha256_16": "52dc085d739dac8a"
   },
   {
    "path": "reports/chatgpt_review/chatgpt_review_2026-12-04_weekend.md",
    "bytes": 49427,
-   "sha256_16": "c1b776295aab183c"
+   "sha256_16": "5f11bb262ed33426"
   },
   {
    "path": "reports/btts_audit/2026-12-04/btts_audit_2026-12-04_weekend.csv",
    "bytes": 65632,
-   "sha256_16": "d6e36ef772757ba4",
+   "sha256_16": "8f8f508c931e6ab1",
    "audit": true
   },
   {
    "path": "reports/btts_audit/2026-12-04/btts_audit_2026-12-04_weekend.json",
    "bytes": 174765,
-   "sha256_16": "b08fb19188de9f32",
+   "sha256_16": "2c24d123183a68d0",
    "audit": true
   },
   {
    "path": "reports/chatgpt_review/btts_audit_review_2026-12-04_weekend.md",
    "bytes": 59858,
-   "sha256_16": "f7dbf7f9342351c9",
+   "sha256_16": "75ccaae41d958f50",
    "audit": true
   },
   {
-   "path": "reports/research_groups/weekend_20261204_0701.csv",
+   "path": "reports/research_groups/weekend_20261204_1538.csv",
    "bytes": 395749,
-   "sha256_16": "de63a77e72cefce5",
+   "sha256_16": "698a04fc9a6e1f6e",
    "research": true
   }
  ],
