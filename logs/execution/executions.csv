@@ -33,3 +33,4 @@ review_20261130_2136,review,ok,2026-11-30 21:36:34,2026-11-30 21:36:34,2 results
 midweek_20261201_0250,midweek,ok,2026-12-01 02:50:00,2026-12-01 02:54:02,"{""english"": ""41 analysed, 4 selected, 0 flagged"", ""european"": ""89 analysed, 12 selected, 0 flagged""}"
 range_20261202_0932,range,ok,2026-12-02 09:32:49,2026-12-02 09:35:50,"{""english"": ""82 analysed, 20 selected, 3 flagged"", ""european"": ""120 analysed, 41 selected, 0 flagged""}"
 range_20261203_1352,range,ok,2026-12-03 13:52:12,2026-12-03 13:54:17,"{""english"": ""75 analysed, 20 selected, 2 flagged"", ""european"": ""76 analysed, 33 selected, 2 flagged""}"
+weekend_20261204_0701,weekend,ok,2026-12-04 07:01:54,2026-12-04 07:05:59,"{""english"": ""70 analysed, 18 selected, 0 flagged"", ""european"": ""51 analysed, 26 selected, 0 flagged""}"

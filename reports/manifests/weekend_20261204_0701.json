@@ -1,0 +1,111 @@
+{
+ "manifest_version": 1,
+ "run_id": "weekend_20261204_0701",
+ "mode": "weekend",
+ "model_version": "v4",
+ "created_at_utc": "2026-12-04 07:06:52",
+ "created_at_london": "2026-12-04 07:06:52 GMT",
+ "git_commit": "c741c168a1593768eede5be9bb25dab27a537c33",
+ "fixture_window": {
+  "text": "Sat 05 Dec 2026 to Sun 06 Dec 2026"
+ },
+ "completion": {
+  "status": "ok",
+  "start_london": "2026-12-04 07:01:54",
+  "finish_london": "2026-12-04 07:05:59",
+  "message": "{\"english\": \"70 analysed, 18 selected, 0 flagged\", \"european\": \"51 analysed, 26 selected, 0 flagged\"}"
+ },
+ "model_files": {
+  "bands_model_pkl": "f48986cb2d94008a",
+  "btts_model_pkl": "56cb8dcb47618aca"
+ },
+ "database": {
+  "max_finished_kickoff_utc": "2026-12-03T20:00:00+00:00",
+  "finished_matches": 70056,
+  "scheduled_matches": 7096,
+  "scored_but_not_finished": 18
+ },
+ "counts": {
+  "fixtures": 121,
+  "by_classification": {
+   "rejected": 77,
+   "Medium": 32,
+   "High": 12
+  },
+  "btts_yes": 17,
+  "competitions": 15
+ },
+ "report_files": [
+  {
+   "path": "reports/weekend/2026-12-04/english_2026-12-04.pdf",
+   "bytes": 129667,
+   "sha256_16": "dd175228ef0784d5"
+  },
+  {
+   "path": "reports/weekend/2026-12-04/english_2026-12-04.csv",
+   "bytes": 37772,
+   "sha256_16": "f35d2e78f9ef57c5"
+  },
+  {
+   "path": "reports/weekend/2026-12-04/european_2026-12-04.pdf",
+   "bytes": 160059,
+   "sha256_16": "0c64d585261c0a4a"
+  },
+  {
+   "path": "reports/weekend/2026-12-04/european_2026-12-04.csv",
+   "bytes": 26338,
+   "sha256_16": "8509c544305de2bb"
+  },
+  {
+   "path": "reports/weekend/2026-12-04/combined_2026-12-04.pdf",
+   "bytes": 233810,
+   "sha256_16": "a817131488ee7ecc"
+  },
+  {
+   "path": "reports/weekend/2026-12-04/combined_2026-12-04.csv",
+   "bytes": 63805,
+   "sha256_16": "293b779740d351d6"
+  },
+  {
+   "path": "reports/weekend/2026-12-04/predictions_2026-12-04.json",
+   "bytes": 118720,
+   "sha256_16": "adb4dbfeef25cefc"
+  },
+  {
+   "path": "reports/chatgpt_review/chatgpt_review_2026-12-04_weekend.md",
+   "bytes": 49427,
+   "sha256_16": "c1b776295aab183c"
+  },
+  {
+   "path": "reports/btts_audit/2026-12-04/btts_audit_2026-12-04_weekend.csv",
+   "bytes": 65632,
+   "sha256_16": "d6e36ef772757ba4",
+   "audit": true
+  },
+  {
+   "path": "reports/btts_audit/2026-12-04/btts_audit_2026-12-04_weekend.json",
+   "bytes": 174765,
+   "sha256_16": "b08fb19188de9f32",
+   "audit": true
+  },
+  {
+   "path": "reports/chatgpt_review/btts_audit_review_2026-12-04_weekend.md",
+   "bytes": 59858,
+   "sha256_16": "f7dbf7f9342351c9",
+   "audit": true
+  },
+  {
+   "path": "reports/research_groups/weekend_20261204_0701.csv",
+   "bytes": 395749,
+   "sha256_16": "de63a77e72cefce5",
+   "research": true
+  }
+ ],
+ "missing_files": [],
+ "data_quality_warnings": [
+  "english competitions with no fixtures: EFL Cup",
+  "european competitions with no fixtures: Scottish Cup, Scottish League Cup, Champions League, Europa League, Conference League, DFB Pokal, KNVB Beker, Coupe de France, Turkish Cup, Copa del Rey, Taca de Portugal",
+  "18 matches in the database carry a score but are not FT/AET/PEN (abandoned, awarded or cancelled); neither the card nor the model counts them as results since 29 Oct"
+ ],
+ "complete": true
+}
