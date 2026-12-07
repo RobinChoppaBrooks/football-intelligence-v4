@@ -6,26 +6,26 @@ Groups are fixed before kick-off in reports/research_groups/<run_id>.csv and nev
 
 | group | fixtures evaluated | over 2.5 | under 2.5 | hit rate | 95% range | not yet played |
 |---|---|---|---|---|---|---|
-| A. Official High | 226 | 156 | 70 | 69% | 63 to 75% | 4 |
-| B. Official Medium (incl. report Weak) | 642 | 408 | 234 | 64% | 60 to 67% | 7 |
-| C. Top 10 rejected by model score | 230 | 148 | 82 | 64% | 58 to 70% | 0 |
-| D. EXPERIMENTAL open-game category A | 690 | 435 | 255 | 63% | 59 to 67% | 11 |
-| E. All eligible fixtures (baseline) | 2883 | 1737 | 1146 | 60% | 58 to 62% | 17 |
+| A. Official High | 226 | 156 | 70 | 69% | 63 to 75% | 12 |
+| B. Official Medium (incl. report Weak) | 645 | 411 | 234 | 64% | 60 to 67% | 43 |
+| C. Top 10 rejected by model score | 230 | 148 | 82 | 64% | 58 to 70% | 10 |
+| D. EXPERIMENTAL open-game category A | 691 | 436 | 255 | 63% | 59 to 67% | 32 |
+| E. All eligible fixtures (baseline) | 2888 | 1741 | 1147 | 60% | 58 to 62% | 120 |
 
-Official selections combined (A + B): 564 of 868 completed fixtures over 2.5. Groups C and D are research candidates, never selections; compare them with this line.
+Official selections combined (A + B): 567 of 871 completed fixtures over 2.5. Groups C and D are research candidates, never selections; compare them with this line.
 
 ## Overlap (completed fixtures in both groups)
 
 | | A | B | C | D |
 |---|---|---|---|---|
 | A | 226 | 0 | 0 | 96 |
-| B | 0 | 642 | 0 | 190 |
+| B | 0 | 645 | 0 | 191 |
 | C | 0 | 0 | 230 | 15 |
-| D | 96 | 190 | 15 | 690 |
+| D | 96 | 191 | 15 | 691 |
 
 In both C and D: 15 fixtures, 9 over 2.5. Overlap is not evidence of a higher chance until it is tested out of sample.
 
-Open-game category A games that went over 2.5: 435. Both teams scored in 359; one team scored all the goals in 76.
+Open-game category A games that went over 2.5: 436. Both teams scored in 359; one team scored all the goals in 77.
 
 ## By run
 
@@ -128,6 +128,16 @@ Open-game category A games that went over 2.5: 435. Both teams scored in 359; on
 | C. Top 10 rejected by model score | 10 | 9 | 1 | 90% | 60 to 98% | 0 |
 | D. EXPERIMENTAL open-game category A | 22 | 12 | 10 | 55% | 35 to 73% | 0 |
 | E. All eligible fixtures (baseline) | 129 | 83 | 46 | 64% | 56 to 72% | 1 |
+
+### midweek_20261207_1231
+
+| group | fixtures evaluated | over 2.5 | under 2.5 | hit rate | 95% range | not yet played |
+|---|---|---|---|---|---|---|
+| A. Official High | 0 | 0 | 0 | - | - | 8 |
+| B. Official Medium (incl. report Weak) | 3 | 3 | 0 | 100% | 44 to 100% | 36 |
+| C. Top 10 rejected by model score | 0 | 0 | 0 | - | - | 10 |
+| D. EXPERIMENTAL open-game category A | 1 | 1 | 0 | 100% | 21 to 100% | 21 |
+| E. All eligible fixtures (baseline) | 5 | 4 | 1 | 80% | 38 to 96% | 103 |
 
 ### range_20261119_1331
 
@@ -511,6 +521,38 @@ Open-game category A games that went over 2.5: 435. Both teams scored in 359; on
 | midweek_20261201_0250 | D | Barnsley v Wycombe | rejected 0.528 | 2-2 | over | Tue 01 Dec 19:45 |
 | midweek_20261201_0250 | D | Harborough Town v Radcliffe | rejected 0.527 | 3-0 | over | Tue 01 Dec 19:45 |
 | midweek_20261201_0250 | D | Plymouth v Bromley | rejected 0.514 | 2-2 | over | Tue 01 Dec 19:45 |
+| midweek_20261207_1231 | D | Barcelona v Manchester City | High 0.661 | - | not played | Tue 08 Dec 20:00 |
+| midweek_20261207_1231 | C1 | Boreham Wood v Sutton Utd | rejected 0.659 | - | not played | Tue 08 Dec 19:00 |
+| midweek_20261207_1231 | D | Manchester United v RB Leipzig | High 0.653 | - | not played | Tue 08 Dec 20:00 |
+| midweek_20261207_1231 | C2 | Heart Of Midlothian v Borac Banja Luka | rejected 0.641 | - | not played | Thu 10 Dec 20:00 |
+| midweek_20261207_1231 | C3 | Real Betis v Como | rejected 0.627 | - | not played | Wed 09 Dec 17:45 |
+| midweek_20261207_1231 | D | South Shields v Scarborough Athletic | Medium 0.621 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Harrogate Town v Woking | Medium 0.620 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | C4 | Aston Villa v Paris Saint Germain | rejected 0.619 | - | not played | Tue 08 Dec 20:00 |
+| midweek_20261207_1231 | D | Chelmsford City v Hemel Hempstead Town | Medium 0.615 | 3-0 | over | Mon 07 Dec 19:45 |
+| midweek_20261207_1231 | D | Hamburger SV v FC Schalke 04 | Medium 0.613 | - | not played | Fri 11 Dec 19:30 |
+| midweek_20261207_1231 | D | Yeovil Town v Wealdstone | Medium 0.611 | - | not played | Wed 09 Dec 19:45 |
+| midweek_20261207_1231 | D | Bayer Leverkusen v Beşiktaş | Medium 0.610 | - | not played | Thu 10 Dec 20:00 |
+| midweek_20261207_1231 | C5 | Liverpool v FC Porto | rejected 0.607 | - | not played | Wed 09 Dec 20:00 |
+| midweek_20261207_1231 | C6 | Bayern Munich v Slavia Praha | rejected 0.605 | - | not played | Tue 08 Dec 20:00 |
+| midweek_20261207_1231 | C7 | Kidderminster Harriers v Carlisle | rejected 0.604 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Swansea v Bolton | Medium 0.602 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Solihull Moors v Worthing | Medium 0.602 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Worksop Town v Darlington 1883 | Medium 0.600 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | C8 | West Brom v Cardiff | rejected 0.594 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Tonbridge Angels v Braintree | Medium 0.592 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Scunthorpe v AFC Fylde | Medium 0.592 | - | not played | Wed 09 Dec 19:45 |
+| midweek_20261207_1231 | D | Chesham United v Weston-super-Mare | Medium 0.589 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | C9 | AC Milan v Sunderland | rejected 0.586 | - | not played | Thu 10 Dec 20:00 |
+| midweek_20261207_1231 | C10 | Marseille v Celta Vigo | rejected 0.585 | - | not played | Thu 10 Dec 17:45 |
+| midweek_20261207_1231 | D | Spennymoor Town v Morecambe | Medium 0.584 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Çorum FK v Amed | Medium 0.583 | - | not played | Fri 11 Dec 17:00 |
+| midweek_20261207_1231 | D | Ebbsfleet United v Slough Town | Medium 0.582 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Walton & Hersham v Folkestone Invicta | Medium 0.581 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Brackley Town v AFC Telford United | rejected 0.572 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Derby v Bristol City | rejected 0.531 | - | not played | Wed 09 Dec 19:45 |
+| midweek_20261207_1231 | D | Millwall v Sheffield Utd | rejected 0.531 | - | not played | Tue 08 Dec 19:45 |
+| midweek_20261207_1231 | D | Auxerre v Toulouse | rejected 0.510 | - | not played | Fri 11 Dec 19:45 |
 | range_20261119_1331 | D | Ajax v ADO Den Haag | High 0.670 | 3-0 | over | Sun 22 Nov 13:30 |
 | range_20261119_1331 | D | Sparta Rotterdam v AZ Alkmaar | High 0.667 | 1-5 | over | Sun 22 Nov 13:30 |
 | range_20261119_1331 | D | FC Augsburg v FSV Mainz 05 | High 0.660 | 3-1 | over | Sun 22 Nov 14:30 |

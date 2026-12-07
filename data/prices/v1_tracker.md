@@ -5,9 +5,9 @@ Judge only after 300 qualifying bets. Counts and units, no percentages.
 
 | Group | Bets | Hits | P/L at best price (units) | P/L at Bet365 (units) |
 |---|---|---|---|---|
-| V1 qualifying | 46 | 25 | -2.84 | -3.79 (on 46) |
-| All selected with a price | 196 | 127 | -3.96 | -7.27 (on 195) |
-| Selected, not V1 | 150 | 102 | -1.12 | -3.48 (on 149) |
+| V1 qualifying | 48 | 27 | -1.53 | -2.55 (on 48) |
+| All selected with a price | 199 | 130 | -2.08 | -5.46 (on 198) |
+| Selected, not V1 | 151 | 103 | -0.55 | -2.91 (on 150) |
 
-Fixtures priced: 205; settled: 196; V1 qualifying awaiting results: 4.
-Progress to judgement: 46 of 300 V1 bets settled.
+Fixtures priced: 252; settled: 199; V1 qualifying awaiting results: 16.
+Progress to judgement: 48 of 300 V1 bets settled.

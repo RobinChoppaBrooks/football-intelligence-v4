@@ -1,0 +1,49 @@
+{
+ "manifest_version": 1,
+ "run_id": "review_20261207_2203",
+ "mode": "review",
+ "model_version": "v4",
+ "created_at_utc": "2026-12-07 22:03:51",
+ "created_at_london": "2026-12-07 22:03:51 GMT",
+ "git_commit": "8d39004ea72b54901a38ac8ef26ec3cddeac1bb4",
+ "fixture_window": {},
+ "completion": {
+  "status": "ok",
+  "start_london": "2026-12-07 22:03:49",
+  "finish_london": "2026-12-07 22:03:49",
+  "message": "5 results added"
+ },
+ "model_files": {
+  "bands_model_pkl": "f48986cb2d94008a",
+  "btts_model_pkl": "56cb8dcb47618aca"
+ },
+ "database": {
+  "max_finished_kickoff_utc": "2026-12-07T20:00:00+00:00",
+  "finished_matches": 70376,
+  "scheduled_matches": 6808,
+  "scored_but_not_finished": 18
+ },
+ "counts": {},
+ "report_files": [
+  {
+   "path": "reports/performance/performance_2026-12-07.md",
+   "bytes": 9781,
+   "sha256_16": "ffcbb80d2972c943"
+  },
+  {
+   "path": "data/results/results_log.csv",
+   "bytes": 241533,
+   "sha256_16": "30518e248bcc9392"
+  },
+  {
+   "path": "data/predictions/predictions_log.csv",
+   "bytes": 2588500,
+   "sha256_16": "d0ebab9f9058a43a"
+  }
+ ],
+ "missing_files": [],
+ "data_quality_warnings": [
+  "18 matches in the database carry a score but are not FT/AET/PEN (abandoned, awarded or cancelled); neither the card nor the model counts them as results since 29 Oct"
+ ],
+ "complete": true
+}
