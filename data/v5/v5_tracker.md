@@ -2,8 +2,8 @@
 
 Pre-registered 19 Nov 2026. Judge after 40 weekends; rules are not changed on what this shows.
 
-Settled bets: 14 (won 4). Staked £150.00. Returned £214.95 (£225.98 if Bet365's Acca Boost applied). P/L £+64.95 (with boost £+75.98).
-Weekends counted: 2 (latest slip per weekend). Open or void-check bets: 0.
+Settled bets: 21 (won 5). Staked £225.00. Returned £264.52 (£277.28 if Bet365's Acca Boost applied). P/L £+39.52 (with boost £+52.28).
+Weekends counted: 3 (latest slip per weekend). Open or void-check bets: 0.
 
 | Run | Bet | Legs | Stake | Odds | Result | Return |
 |---|---|---|---|---|---|---|
@@ -21,3 +21,10 @@ Weekends counted: 2 (latest slip per weekend). Open or void-check bets: 0.
 | v5_20261127_1714 | treble 1 | 3 | £15.00 | 3.53 | won | £52.99 |
 | v5_20261127_1714 | treble 2 | 3 | £15.00 | 3.49 | lost | £0.00 |
 | v5_20261127_1714 | treble 3 | 3 | £15.00 | 2.87 | won | £43.10 |
+| v5_20261204_1541 | eight-fold | 8 | £5.00 | 7.75 | lost | £0.00 |
+| v5_20261204_1541 | five-fold 1 | 5 | £10.00 | 6.23 | lost | £0.00 |
+| v5_20261204_1541 | five-fold 2 | 5 | £10.00 | 7.37 | lost | £0.00 |
+| v5_20261204_1541 | ten-fold | 10 | £5.00 | 14.34 | lost | £0.00 |
+| v5_20261204_1541 | treble 1 | 3 | £15.00 | 2.83 | lost | £0.00 |
+| v5_20261204_1541 | treble 2 | 3 | £15.00 | 3.3 | won | £49.57 |
+| v5_20261204_1541 | treble 3 | 3 | £15.00 | 3.28 | lost | £0.00 |
