@@ -38,3 +38,5 @@
 - Cards PDF in reports/castles/<start>/ on the Friday weekend run (Sat to Sun) and Monday midweek run (Mon to Fri); section in the
   email, PDF attached. Pre-match log data/castles/castles_log.csv, settled each Monday review into data/castles/castles_tracker.md.
 - Name: V5 here means this Castles lane. v5.py (short-Overs price portfolio, 19 Nov) keeps its files; the two are separate.
+- 11 Dec 2026 (afternoon), V5.1 (Rob): pick only when no game in either side's last 5 had more than 3 goals (replaces the opponent
+  test). Backtest 76 of 136, fortress 30 of 44. Cards use the V4 clean-sheet shield (grey 0 or 1, amber 2, red 3+) on both teams.

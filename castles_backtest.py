@@ -24,11 +24,13 @@ def profiles(db):
     a = done.assign(tid=done.away_id, gf=done.ft_away, ga=done.ft_home)
     tg = pd.concat([h, a])[["fixture_id", "season", "kickoff_utc", "tid", "gf", "ga"]].sort_values(["tid", "season", "kickoff_utc"])
     tg["cs"] = (tg.ga == 0).astype(int); tg["fts"] = (tg.gf == 0).astype(int)
+    tg["tot"] = tg.gf + tg.ga
     tg["s2"] = (tg.gf >= 2).astype(int); tg["c2"] = (tg.ga >= 2).astype(int); tg["o3"] = ((tg.gf + tg.ga) >= 3).astype(int)
     grp = tg.groupby(["tid", "season"])
     out = {}
     for k in ["cs", "fts", "s2", "c2", "o3"]:
         out[k] = grp[k].transform(lambda s: s.shift(1).rolling(5, min_periods=5).sum())   # the 5 games BEFORE this one
+    out["mx"] = grp["tot"].transform(lambda s: s.shift(1).rolling(5, min_periods=5).max())   # biggest game total in the last 5
     for k, v in out.items(): tg["l5_" + k] = v
     return fx, done, tg
 
@@ -40,8 +42,8 @@ def table(done, tg):
         except KeyError: continue
         if pd.isna(H.l5_cs) or pd.isna(A.l5_cs): continue
         rows.append(dict(fixture_id=r.fixture_id, league=LEAGUES[r.league_id], season=r.season, tot=int(r.ft_home + r.ft_away),
-                         **{f"h_{k}": int(H["l5_" + k]) for k in ["cs", "fts", "s2", "c2", "o3"]},
-                         **{f"a_{k}": int(A["l5_" + k]) for k in ["cs", "fts", "s2", "c2", "o3"]}))
+                         **{f"h_{k}": int(H["l5_" + k]) for k in ["cs", "fts", "s2", "c2", "o3", "mx"]},
+                         **{f"a_{k}": int(A["l5_" + k]) for k in ["cs", "fts", "s2", "c2", "o3", "mx"]}))
     d = pd.DataFrame(rows); d["under"] = (d.tot <= 2).astype(int); return d
 
 def castle_side(d, side, cs=3, s2max=None):
@@ -69,6 +71,10 @@ def rules(d):
         "R7 double castle: both sides 3+ clean sheets": castle_side(d, "h") & castle_side(d, "a"),
         "R8 castle v castle-lite: one 3+, other 2+ clean sheets": either(3, None, lambda d, o: d[f"{o}_cs"] >= 2),
         "R9 castle (3+) v leaky side (opponent let in 2+ in 3+ of 5)": either(3, None, lambda d, o: d[f"{o}_c2"] >= 3),
+        "R10 true castle, castle side no game over 3 goals": either(3, 1, None) & pd.Series(False, index=d.index) | (castle_side(d, "h", 3, 1) & (d.h_mx <= 3)) | (castle_side(d, "a", 3, 1) & (d.a_mx <= 3)),
+        "R11 V5.1 Rob's rule: true castle, BOTH sides no game over 3 goals": (castle_side(d, "h", 3, 1) | castle_side(d, "a", 3, 1)) & (d.h_mx <= 3) & (d.a_mx <= 3),
+        "R12 V5.1 fortress: as R11 with 4+ clean sheets": (castle_side(d, "h", 4, 1) | castle_side(d, "a", 4, 1)) & (d.h_mx <= 3) & (d.a_mx <= 3),
+        "R13 both sides no game over 3 goals (no castle needed)": (d.h_mx <= 3) & (d.a_mx <= 3),
     }
 
 def main():

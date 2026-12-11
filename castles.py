@@ -8,8 +8,9 @@ Rule (pre-registered 11 Dec 2026; never tuned on live results; docs/research/cas
   Form = each side's previous 5 league games this season (FT/AET/PEN results; same as V4.1's last_n). Both sides need 5.
   CASTLE     a side with 3 or more clean sheets in its last 5 AND scored 2+ in 1 or fewer (it keeps them out and does not score many)
   FORTRESS   a castle with 4 or 5 clean sheets
-  PICK       a castle (or fortress) whose opponent's games had 3+ goals in 2 or fewer of its last 5  ->  UNDER 2.5
-  Backtest (Rob's 14 leagues, 2023-24 to 10 Dec 2026): castle picks landed Under 2.5 in 299 of 542; fortress picks 71 of 114.
+  PICK       a castle (or fortress), and no game in EITHER side's last 5 had more than 3 goals (2-1 or 3-0 fine; 2-2, 3-1, 4-2, 5-0
+             void) -> UNDER 2.5. V5.1, Rob, 11 Dec 2026 (replaces the 11 Dec morning opponent test "3+ goals in 2 or fewer of 5").
+  Backtest (Rob's 14 leagues, 2023-24 to 10 Dec 2026): castle picks landed Under 2.5 in 76 of 136; fortress picks 30 of 44.
   Every fixture: 7,930 of 17,166. Clean sheets on their own (either side 3+) landed 1,843 of 4,023, no better than every fixture.
 
     python castles.py cards YYYY-MM-DD YYYY-MM-DD [--db football.db]   cards PDF + CSV for fixtures not yet kicked off, pre-match log
@@ -27,10 +28,10 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Flowable, K
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIN = ("FT", "AET", "PEN")
-CS_MIN, S2_MAX, OPP_O3_MAX, FORTRESS_CS = 3, 1, 2, 4
+CS_MIN, S2_MAX, MAX_GOALS, FORTRESS_CS = 3, 1, 3, 4
 NO_RISK = "none flagged in the counts"
 LOG, TRACK = "data/castles/castles_log.csv", "data/castles/castles_tracker.md"
-BACKTEST = ("Backtest, 14 leagues, 2023-24 to now: castle picks landed Under 2.5 in 299 of 542, fortress picks 71 of 114. "
+BACKTEST = ("Backtest, 14 leagues, 2023-24 to now: castle picks landed Under 2.5 in 76 of 136, fortress picks 30 of 44. "
             "Every fixture: 7,930 of 17,166.")
 
 comp = json.load(open(os.path.join(HERE, "config", "competitions.json")))
@@ -52,20 +53,21 @@ def last5(fx, tid, season, before):
 
 def counts(rs):
     return dict(cs=sum(r["ga"] == 0 for r in rs), fts=sum(r["gf"] == 0 for r in rs), s2=sum(r["gf"] >= 2 for r in rs),
-                c2=sum(r["ga"] >= 2 for r in rs), o3=sum(r["gf"] + r["ga"] >= 3 for r in rs), n=len(rs))
+                c2=sum(r["ga"] >= 2 for r in rs), o3=sum(r["gf"] + r["ga"] >= 3 for r in rs), mx=max((r["gf"] + r["ga"] for r in rs), default=0),
+                big=[f"{r['gf']}-{r['ga']}" for r in rs if r["gf"] + r["ga"] > MAX_GOALS], n=len(rs))
 
 def is_castle(k): return k["n"] == 5 and k["cs"] >= CS_MIN and k["s2"] <= S2_MAX
 
-def assess(hk, ak):
+def assess(hk, ak, hn="home", an="away"):
     """returns (status, castle sides, reason). status: PICK | NEAR | NONE"""
     sides = [s for s, k in (("home", hk), ("away", ak)) if is_castle(k)]
     if hk["n"] < 5 or ak["n"] < 5: return "NONE", [], ""
     if sides:
-        ok = [s for s in sides if (ak if s == "home" else hk)["o3"] <= OPP_O3_MAX]
-        if ok: return "PICK", ok, ""
-        return "NEAR", sides, "opponent too open (3+ goal games in 3 or more of its last 5)"
+        if hk["mx"] <= MAX_GOALS and ak["mx"] <= MAX_GOALS: return "PICK", sides, ""
+        bad = [f"{nm} {', '.join(k['big'])}" for nm, k in ((hn, hk), (an, ak)) if k["big"]]
+        return "NEAR", sides, "game over 3 goals: " + "; ".join(bad)
     cs_only = [s for s, k in (("home", hk), ("away", ak)) if k["cs"] >= CS_MIN]
-    if cs_only: return "NEAR", cs_only, "clean sheets but scores too freely (scored 2+ in 2 or more), not a castle"
+    if cs_only: return "NEAR", cs_only, "scores too freely (scored 2+ in 2 or more), not a castle"
     return "NONE", [], ""
 
 def fixtures(fx, start, end):
@@ -76,22 +78,20 @@ def fixtures(fx, start, end):
 _f = next(p for p in (os.path.join(HERE, "fonts"), "/usr/share/fonts/truetype/dejavu") if os.path.exists(os.path.join(p, "DejaVuSans.ttf")))
 pdfmetrics.registerFont(TTFont("DV", os.path.join(_f, "DejaVuSans.ttf"))); pdfmetrics.registerFont(TTFont("DVB", os.path.join(_f, "DejaVuSans-Bold.ttf")))
 BG, CARD, LINE, TXT, MUTED, EMPTY = (colors.HexColor(x) for x in ("#0F1117", "#1A1D26", "#2A2E3A", "#E6E8EF", "#8B90A0", "#3A3F4C"))
-GREEN, AMBER, RED, STONE = (colors.HexColor(x) for x in ("#3DDC97", "#F5B942", "#FF6B6B", "#7FB2FF"))
+GREEN, AMBER, RED = (colors.HexColor(x) for x in ("#3DDC97", "#F5B942", "#FF6B6B"))
 W, H = A4; CW = W - 24 * mm; CH = 76 * mm
 st = {k: ParagraphStyle(k, fontName=f, fontSize=s, textColor=cl, leading=s * 1.35) for k, f, s, cl in
       (("h1", "DVB", 17, TXT), ("h2", "DVB", 12, TXT), ("body", "DV", 8.5, TXT), ("mut", "DV", 7.8, MUTED), ("sm", "DV", 7.2, TXT), ("smb", "DVB", 7.2, TXT))}
 def P(t, s="body"): return Paragraph(str(t).replace("&", "&amp;"), st[s])
 
-def castle_icon(cv, cx, cy, col, h=5.2 * mm):
-    """drawn castle: wall with three battlements and a gate."""
-    w = h * 1.15; x0, y0 = cx - w / 2, cy - h / 2
-    cv.setFillColor(col); cv.setStrokeColor(col)
-    cv.rect(x0, y0, w, h * 0.68, fill=1, stroke=0)
-    bw = w / 5
-    for i in (0, 2, 4): cv.rect(x0 + i * bw, y0 + h * 0.68, bw, h * 0.32, fill=1, stroke=0)
-    cv.setFillColor(CARD); gw = w * 0.26
-    p = cv.beginPath(); p.moveTo(cx - gw / 2, y0); p.lineTo(cx - gw / 2, y0 + h * 0.3); p.curveTo(cx - gw / 2, y0 + h * 0.45, cx + gw / 2, y0 + h * 0.45, cx + gw / 2, y0 + h * 0.3)
-    p.lineTo(cx + gw / 2, y0); p.close(); cv.drawPath(p, fill=1, stroke=0)
+def shield(cv, cx, cy, col, num, h=4.4 * mm):
+    """V4 clean-sheet shield (report_v4.py), unchanged: count inside, grey 0 or 1, amber 2, red 3 or more."""
+    w = h * 0.86; top, bot = cy + h / 2, cy - h / 2
+    p = cv.beginPath(); p.moveTo(cx - w / 2, top); p.lineTo(cx + w / 2, top); p.lineTo(cx + w / 2, cy)
+    p.curveTo(cx + w / 2, bot + h * 0.2, cx + w * 0.15, bot + h * 0.05, cx, bot)
+    p.curveTo(cx - w * 0.15, bot + h * 0.05, cx - w / 2, bot + h * 0.2, cx - w / 2, cy); p.close()
+    cv.setFillColor(col); cv.setStrokeColor(col); cv.drawPath(p, fill=1, stroke=0)
+    cv.setFillColor(BG); cv.setFont("DVB", 7); cv.drawCentredString(cx, cy - 1.0 * mm, str(num))
 
 class Card(Flowable):
     def __init__(s, d): super().__init__(); s.d = d; s.width, s.height = CW, CH
@@ -101,7 +101,7 @@ class Card(Flowable):
                 on = f(rs[i]); s.canv.setFillColor(col if on else EMPTY); s.canv.setStrokeColor(col if on else LINE); s.canv.circle(x + i * 6.2 * mm, y, 2.3 * mm, fill=1, stroke=1)
     def draw(s):
         cv, d = s.canv, s.d
-        fort = d["tier"] == "FORTRESS"; edge = GREEN if fort else STONE
+        fort = d["tier"] == "FORTRESS"; edge = GREEN if fort else AMBER
         cv.setFillColor(CARD); cv.setStrokeColor(edge); cv.setLineWidth(1.2); cv.roundRect(0, 0, s.width, s.height, 3 * mm, fill=1, stroke=1)
         top = s.height
         cv.setFillColor(TXT); cv.setFont("DVB", 12.5); cv.drawString(6 * mm, top - 9 * mm, d["fixture"])
@@ -115,7 +115,7 @@ class Card(Flowable):
                                                       (d["away"], "away", d["ar"], d["ak"], "away" in d["sides"]))):
             px = 6 * mm + k * (s.width / 2)
             lab = f"{name.upper()}  {ven}"; cv.setFillColor(TXT); cv.setFont("DVB", 9); cv.drawString(px, y, lab)
-            if cas: castle_icon(cv, px + pdfmetrics.stringWidth(lab, "DVB", 9) + 5 * mm, y + 1.3 * mm, GREEN if kk["cs"] >= FORTRESS_CS else STONE)
+            shield(cv, px + pdfmetrics.stringWidth(lab, "DVB", 9) + 4.5 * mm, y + 1.2 * mm, RED if kk["cs"] >= 3 else (AMBER if kk["cs"] == 2 else MUTED), kk["cs"])
             cv.setFillColor(TXT); cv.setFont("DVB", 10.5); cv.drawString(px, y - 5.5 * mm, "   ".join(f"{r['gf']}-{r['ga']}" for r in rs))
             yy = y - 12.5 * mm
             for lab2, f, col, big in (("CLEAN SHEET", lambda r: r["ga"] == 0, GREEN, True), ("FAILED TO SCORE", lambda r: r["gf"] == 0, GREEN, True),
@@ -144,7 +144,7 @@ def cards(start, end, db):
     for r in up.itertuples():
         hr, ar = last5(fx, r.home_id, r.season, r.ko), last5(fx, r.away_id, r.season, r.ko)
         hk, ak = counts(hr), counts(ar); n += 1
-        status, sides, why_not = assess(hk, ak)
+        status, sides, why_not = assess(hk, ak, teams[r.home_id], teams[r.away_id])
         if status == "NONE": continue
         home, away = teams[r.home_id], teams[r.away_id]
         d = dict(fixture_id=int(r.fixture_id), fixture=f"{home} v {away}", home=home, away=away, comp=COMPS[r.league_id],
@@ -156,8 +156,8 @@ def cards(start, end, db):
         parts = []
         for s in sides:
             k, o, on = ks[s], ks["away" if s == "home" else "home"], away if s == "home" else home
-            parts.append(f"{home if s == 'home' else away} kept {k['cs']} clean sheets and scored 2+ in {k['s2']} of 5; {on} games had 3+ in {o['o3']} of 5")
-        d["why"] = "; ".join(parts)
+            parts.append(f"{home if s == 'home' else away} kept {k['cs']} clean sheets and scored 2+ in {k['s2']} of 5")
+        d["why"] = "; ".join(parts) + "; no game over 3 goals for either side"
         risk = []
         for s, nm in (("home", home), ("away", away)):
             k = ks[s]
@@ -179,7 +179,7 @@ def cards(start, end, db):
           P(f"UNDER 2.5 lane  ·  {window}  ·  {n} fixtures checked in your competitions  ·  "
             f"{sum(d['tier'] == 'FORTRESS' for d in picks)} fortress, {sum(d['tier'] == 'CASTLE' for d in picks)} castle picks", "mut"), Spacer(1, 2 * mm),
           P("Castle: 3+ clean sheets in the last 5 AND scored 2+ in 1 or fewer. Fortress: a castle with 4 or 5 clean sheets. "
-            "Pick: the castle's opponent had 3+ goal games in 2 or fewer of its last 5. Separate from the V4.1 Overs pool; "
+            "Pick: no game in either side's last 5 had more than 3 goals (2-1 or 3-0 fine; 2-2, 3-1, 5-0 void). Separate from the V4.1 Overs pool; "
             "a castle fixture is never in both.", "sm"), Spacer(1, 1.5 * mm), P(BACKTEST, "mut"), Spacer(1, 4 * mm)]
     if not picks: el.append(P("No fixture meets the Castle rule in this window. None padded in.", "h2"))
     for d in picks: el += [KeepTogether([Card(d)]), Spacer(1, 4 * mm)]
@@ -189,13 +189,13 @@ def cards(start, end, db):
         for d in near:
             for s in d["sides"]:
                 k = d["hk"] if s == "home" else d["ak"]
-                data.append([d["fixture"], d["comp"], d["kickoff"], d["home"] if s == "home" else d["away"], f"{k['cs']} of 5", f"{k['s2']} of 5", d["why_not"].split(" (")[0]])
-        t = Table([[P(x, "smb" if i == 0 else "sm") for x in row] for i, row in enumerate(data)], colWidths=[44 * mm, 25 * mm, 22 * mm, 26 * mm, 17 * mm, 15 * mm, 37 * mm], repeatRows=1)
+                data.append([d["fixture"], d["comp"], d["kickoff"], d["home"] if s == "home" else d["away"], f"{k['cs']} of 5", f"{k['s2']} of 5", d["why_not"]])
+        t = Table([[P(x, "smb" if i == 0 else "sm") for x in row] for i, row in enumerate(data)], colWidths=[38 * mm, 25 * mm, 19 * mm, 24 * mm, 15 * mm, 15 * mm, 50 * mm], repeatRows=1)
         t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), CARD), ("LINEBELOW", (0, 0), (-1, -1), 0.4, LINE), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
         el.append(t)
     doc.build(el, onFirstPage=lambda cv, dc: bg(cv, dc, window), onLaterPages=lambda cv, dc: bg(cv, dc, window))
     # CSV and the pre-match log (earlier rows never edited)
-    rows = [dict(run_id=run_id, generated_at=stamp.isoformat(timespec="seconds"), rule="v5_castle_2026-12-11", fixture_id=d["fixture_id"],
+    rows = [dict(run_id=run_id, generated_at=stamp.isoformat(timespec="seconds"), rule="v5.1_castle_2026-12-11", fixture_id=d["fixture_id"],
                  kickoff_utc=d["ko"].isoformat(), comp=d["comp"], home=d["home"], away=d["away"], tier=d["tier"], castle=d["castle_names"],
                  home_last5=" ".join(f"{r['gf']}-{r['ga']}" for r in d["hr"]), away_last5=" ".join(f"{r['gf']}-{r['ga']}" for r in d["ar"]),
                  home_cs=d["hk"]["cs"], away_cs=d["ak"]["cs"], home_s2=d["hk"]["s2"], away_s2=d["ak"]["s2"], home_o3=d["hk"]["o3"], away_o3=d["ak"]["o3"])
@@ -227,7 +227,7 @@ def review(db):
          f"Fortress: {int(((s.tier == 'FORTRESS') & (s.result == 'landed')).sum())} of {int((s.tier == 'FORTRESS').sum())}.  "
          f"Castle: {int(((s.tier == 'CASTLE') & (s.result == 'landed')).sum())} of {int((s.tier == 'CASTLE').sum())}.  "
          f"Open: {int((m.result == 'open').sum())}. Void: {int((m.result == 'void').sum())}.", "",
-         "Backtest reference: castle picks 299 of 542, fortress picks 71 of 114 (2023-24 to 10 Dec 2026).", "",
+         "Backtest reference (V5.1 rule): castle picks 76 of 136, fortress picks 30 of 44 (2023-24 to 10 Dec 2026).", "",
          "| Kick-off | Comp | Fixture | Tier | Score | Result |", "|---|---|---|---|---|---|"]
     for r in m.sort_values("kickoff_utc").itertuples():
         L.append(f"| {r.kickoff_utc[:16].replace('T', ' ')} | {r.comp} | {r.home} v {r.away} | {r.tier} | {r.score} | {r.result} |")

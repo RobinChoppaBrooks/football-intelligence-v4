@@ -1,33 +1,8 @@
 {
- "run_id": "castles_20261211_1251",
- "generated_at": "2026-12-11T12:51:02+00:00",
+ "run_id": "castles_20261211_1454",
+ "generated_at": "2026-12-11T14:54:37+00:00",
  "window": "Sat 12 Dec to Sun 13 Dec 2026",
  "checked": 104,
  "pdf": "reports/castles/2026-12-12/castles_2026-12-12.pdf",
- "picks": [
-  {
-   "fixture": "Sunderland v Nottingham Forest",
-   "comp": "Premier League",
-   "kickoff": "Sun 13 Dec 14:00",
-   "tier": "CASTLE",
-   "castle": "Sunderland",
-   "why": "Sunderland kept 3 clean sheets and scored 2+ in 0 of 5; Nottingham Forest games had 3+ in 2 of 5"
-  },
-  {
-   "fixture": "Kocaelispor v Gen\u00e7lerbirli\u011fi S.K.",
-   "comp": "Super Lig",
-   "kickoff": "Sun 13 Dec 10:30",
-   "tier": "CASTLE",
-   "castle": "Gen\u00e7lerbirli\u011fi S.K.",
-   "why": "Gen\u00e7lerbirli\u011fi S.K. kept 3 clean sheets and scored 2+ in 1 of 5; Kocaelispor games had 3+ in 2 of 5"
-  },
-  {
-   "fixture": "Vit\u00f3ria SC v Alverca",
-   "comp": "Primeira Liga",
-   "kickoff": "Sun 13 Dec 18:00",
-   "tier": "CASTLE",
-   "castle": "Vit\u00f3ria SC",
-   "why": "Vit\u00f3ria SC kept 3 clean sheets and scored 2+ in 1 of 5; Alverca games had 3+ in 2 of 5"
-  }
- ]
+ "picks": []
 }

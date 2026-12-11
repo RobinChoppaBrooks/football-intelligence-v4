@@ -96,7 +96,7 @@ def castles_section():
     if not os.path.exists(p): return ""
     j = json.load(open(p))
     if _dt.datetime.now(_dt.timezone.utc) - _dt.datetime.fromisoformat(j["generated_at"]) > _dt.timedelta(hours=3): return ""
-    head = H2 + "V5 Castles: Under 2.5</h2>" + f'<p style="margin:0 0 6px;font-size:13px">{esc(j["window"])}. {j["checked"]} fixtures checked. Castle: 3+ clean sheets and scored 2+ in 1 or fewer; fortress 4+ clean sheets; pick when the opponent had 3+ goal games in 2 or fewer of 5. Backtest: castle picks 299 of 542, fortress 71 of 114.</p>'
+    head = H2 + "V5 Castles: Under 2.5</h2>" + f'<p style="margin:0 0 6px;font-size:13px">{esc(j["window"])}. {j["checked"]} fixtures checked. Castle: 3+ clean sheets and scored 2+ in 1 or fewer; fortress 4+ clean sheets; pick only when no game in either side's last 5 had more than 3 goals. Backtest: castle picks 76 of 136, fortress 30 of 44.</p>'
     if not j["picks"]: return head + '<p style="margin:0;font-size:13px">No fixture meets the Castle rule in this window.</p>'
     rows = "".join(f'<tr><td style="padding:3px 6px"><b>{esc(x["tier"])}</b></td><td style="padding:3px 6px">{esc(x["fixture"])}</td><td style="padding:3px 6px">{esc(x["comp"])}</td><td style="padding:3px 6px">{esc(x["kickoff"])}</td><td style="padding:3px 6px;font-size:12px">{esc(x["why"])}</td></tr>' for x in j["picks"])
     return head + f'<table style="border-collapse:collapse;font-size:13px">{rows}</table>'
