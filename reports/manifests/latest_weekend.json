@@ -1,111 +1,111 @@
 {
  "manifest_version": 1,
- "run_id": "weekend_20261204_1538",
+ "run_id": "weekend_20261211_0702",
  "mode": "weekend",
  "model_version": "v4",
- "created_at_utc": "2026-12-04 15:41:35",
- "created_at_london": "2026-12-04 15:41:35 GMT",
- "git_commit": "acdeff56878d647e41ea24c6aee9dceddbcf7e55",
+ "created_at_utc": "2026-12-11 07:05:17",
+ "created_at_london": "2026-12-11 07:05:17 GMT",
+ "git_commit": "10e221f8ff88a382d196fe261706e39cba22ea9e",
  "fixture_window": {
-  "text": "Sat 05 Dec 2026 to Sun 06 Dec 2026"
+  "text": "Sat 12 Dec 2026 to Sun 13 Dec 2026"
  },
  "completion": {
   "status": "ok",
-  "start_london": "2026-12-04 15:38:03",
-  "finish_london": "2026-12-04 15:40:31",
-  "message": "{\"english\": \"70 analysed, 18 selected, 0 flagged\", \"european\": \"51 analysed, 26 selected, 0 flagged\"}"
+  "start_london": "2026-12-11 07:02:02",
+  "finish_london": "2026-12-11 07:04:14",
+  "message": "{\"english\": \"50 analysed, 4 selected, 0 flagged\", \"european\": \"54 analysed, 29 selected, 0 flagged\"}"
  },
  "model_files": {
   "bands_model_pkl": "f48986cb2d94008a",
   "btts_model_pkl": "56cb8dcb47618aca"
  },
  "database": {
-  "max_finished_kickoff_utc": "2026-12-04T10:30:00+00:00",
-  "finished_matches": 70057,
-  "scheduled_matches": 7093,
-  "scored_but_not_finished": 18
+  "max_finished_kickoff_utc": "2026-12-10T20:00:00+00:00",
+  "finished_matches": 70497,
+  "scheduled_matches": 6724,
+  "scored_but_not_finished": 15
  },
  "counts": {
-  "fixtures": 121,
+  "fixtures": 104,
   "by_classification": {
-   "rejected": 77,
-   "Medium": 32,
+   "rejected": 71,
+   "Medium": 21,
    "High": 12
   },
-  "btts_yes": 17,
-  "competitions": 15
+  "btts_yes": 18,
+  "competitions": 14
  },
  "report_files": [
   {
-   "path": "reports/weekend/2026-12-04/english_2026-12-04.pdf",
-   "bytes": 129667,
-   "sha256_16": "a7473182bf621797"
+   "path": "reports/weekend/2026-12-11/english_2026-12-11.pdf",
+   "bytes": 75677,
+   "sha256_16": "e387702edecbcb75"
   },
   {
-   "path": "reports/weekend/2026-12-04/english_2026-12-04.csv",
-   "bytes": 37772,
-   "sha256_16": "f35d2e78f9ef57c5"
+   "path": "reports/weekend/2026-12-11/english_2026-12-11.csv",
+   "bytes": 27794,
+   "sha256_16": "4bf9749d0fbeef86"
   },
   {
-   "path": "reports/weekend/2026-12-04/european_2026-12-04.pdf",
-   "bytes": 160059,
-   "sha256_16": "9ef24ab73904b9b8"
+   "path": "reports/weekend/2026-12-11/european_2026-12-11.pdf",
+   "bytes": 168211,
+   "sha256_16": "082f06ca6952284b"
   },
   {
-   "path": "reports/weekend/2026-12-04/european_2026-12-04.csv",
-   "bytes": 26338,
-   "sha256_16": "8509c544305de2bb"
+   "path": "reports/weekend/2026-12-11/european_2026-12-11.csv",
+   "bytes": 27426,
+   "sha256_16": "231976a78a1eef98"
   },
   {
-   "path": "reports/weekend/2026-12-04/combined_2026-12-04.pdf",
-   "bytes": 233810,
-   "sha256_16": "629ee7f2800c8c5e"
+   "path": "reports/weekend/2026-12-11/combined_2026-12-11.pdf",
+   "bytes": 188980,
+   "sha256_16": "893997ef2dfbfc57"
   },
   {
-   "path": "reports/weekend/2026-12-04/combined_2026-12-04.csv",
-   "bytes": 63805,
-   "sha256_16": "293b779740d351d6"
+   "path": "reports/weekend/2026-12-11/combined_2026-12-11.csv",
+   "bytes": 54915,
+   "sha256_16": "d80a4fe33ebc1c5d"
   },
   {
-   "path": "reports/weekend/2026-12-04/predictions_2026-12-04.json",
-   "bytes": 118720,
-   "sha256_16": "52dc085d739dac8a"
+   "path": "reports/weekend/2026-12-11/predictions_2026-12-11.json",
+   "bytes": 101429,
+   "sha256_16": "b5dea70516464db3"
   },
   {
-   "path": "reports/chatgpt_review/chatgpt_review_2026-12-04_weekend.md",
-   "bytes": 49427,
-   "sha256_16": "5f11bb262ed33426"
+   "path": "reports/chatgpt_review/chatgpt_review_2026-12-11_weekend.md",
+   "bytes": 37544,
+   "sha256_16": "6fcd845a0a057a92"
   },
   {
-   "path": "reports/btts_audit/2026-12-04/btts_audit_2026-12-04_weekend.csv",
-   "bytes": 65632,
-   "sha256_16": "8f8f508c931e6ab1",
+   "path": "reports/btts_audit/2026-12-11/btts_audit_2026-12-11_weekend.csv",
+   "bytes": 56790,
+   "sha256_16": "24fdd86ee32ef1de",
    "audit": true
   },
   {
-   "path": "reports/btts_audit/2026-12-04/btts_audit_2026-12-04_weekend.json",
-   "bytes": 174765,
-   "sha256_16": "2c24d123183a68d0",
+   "path": "reports/btts_audit/2026-12-11/btts_audit_2026-12-11_weekend.json",
+   "bytes": 150599,
+   "sha256_16": "87a3d7d90a5191db",
    "audit": true
   },
   {
-   "path": "reports/chatgpt_review/btts_audit_review_2026-12-04_weekend.md",
-   "bytes": 59858,
-   "sha256_16": "75ccaae41d958f50",
+   "path": "reports/chatgpt_review/btts_audit_review_2026-12-11_weekend.md",
+   "bytes": 53899,
+   "sha256_16": "f91466e97e4bd654",
    "audit": true
   },
   {
-   "path": "reports/research_groups/weekend_20261204_1538.csv",
-   "bytes": 395749,
-   "sha256_16": "698a04fc9a6e1f6e",
+   "path": "reports/research_groups/weekend_20261211_0702.csv",
+   "bytes": 343854,
+   "sha256_16": "02cb808506cd6000",
    "research": true
   }
  ],
  "missing_files": [],
  "data_quality_warnings": [
-  "english competitions with no fixtures: EFL Cup",
-  "european competitions with no fixtures: Scottish Cup, Scottish League Cup, Champions League, Europa League, Conference League, DFB Pokal, KNVB Beker, Coupe de France, Turkish Cup, Copa del Rey, Taca de Portugal",
-  "18 matches in the database carry a score but are not FT/AET/PEN (abandoned, awarded or cancelled); neither the card nor the model counts them as results since 29 Oct"
+  "english competitions with no fixtures: National League, FA Cup, EFL Cup",
+  "european competitions with no fixtures: Scottish Cup, Champions League, Europa League, Conference League, DFB Pokal, KNVB Beker, Coupe de France, Turkish Cup, Copa del Rey, Taca de Portugal",
+  "15 matches in the database carry a score but are not FT/AET/PEN (abandoned, awarded or cancelled); neither the card nor the model counts them as results since 29 Oct"
  ],
  "complete": true
 }

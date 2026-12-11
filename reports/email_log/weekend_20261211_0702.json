@@ -1,0 +1,17 @@
+{
+ "run_id": "weekend_20261211_0702",
+ "mode": "weekend",
+ "kind": "report",
+ "subject": "Football V4.1 weekend: Sat 12 Dec to Sun 13 Dec",
+ "to": "robin@facestagram.co.uk",
+ "sent_utc": "2026-12-11 07:05:20",
+ "body": "reports/weekend/2026-12-11/email_2026-12-11_weekend.html",
+ "body_bytes": 117336,
+ "attachments": [
+  "reports/weekend/2026-12-11/combined_2026-12-11.pdf",
+  "reports/chatgpt_review/chatgpt_review_2026-12-11_weekend.md"
+ ],
+ "message_id": "<179697271823.2400.14712881477050197848@football-intelligence-v4>",
+ "dry_run": false,
+ "error": null
+}
