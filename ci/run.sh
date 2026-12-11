@@ -67,12 +67,16 @@ if [ "$MODE" != "download-only" ] && [ "$MODE" != "prices" ] && [ "$MODE" != "fe
       # pre-match prices of the selected fixtures, research tracker only, never in the reports (19 Nov 2026)
       python log_prices.py "$RUN_ID" || echo "prices skipped: $?"
       # V5 short-Overs slip, Friday to Sunday, on the Friday weekend run only (research model, 19 Nov 2026)
+      # V5 Castles (Under 2.5) cards, display and tracking only (Rob, 11 Dec 2026): weekend = Saturday and Sunday, midweek = today to Friday
+      if [ "$MODE" = "weekend" ]; then python castles.py cards "$(TZ=Europe/London date -d '+1 day' +%F)" "$(TZ=Europe/London date -d '+2 day' +%F)" || echo "castles skipped: $?"; fi
+      if [ "$MODE" = "midweek" ]; then python castles.py cards "$(TZ=Europe/London date +%F)" "$(TZ=Europe/London date -d '+4 day' +%F)" || echo "castles skipped: $?"; fi
       if [ "$MODE" = "weekend" ]; then python v5.py slip "$(TZ=Europe/London date +%F)" "$(TZ=Europe/London date -d '+2 day' +%F)" || echo "v5 skipped: $?"; fi
       ;;
     review)
       python research_groups.py review || echo "research groups review skipped: $?"
       python value_tracker.py football.db || echo "value tracker skipped: $?"
       python v5.py review || echo "v5 review skipped: $?"
+      python castles.py review || echo "castles review skipped: $?"
       ;;
   esac
   python write_manifest.py "$RUN_ID" --commit "$GITHUB_SHA" || echo "manifest skipped: $?"

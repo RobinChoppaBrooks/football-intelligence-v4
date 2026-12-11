@@ -25,6 +25,7 @@ Actions tab -> Run workflow -> mode `midweek`, `weekend` or `review`.
 - `bands_model.pkl`, `btts_model.pkl` the locked models (scikit-learn 1.8.0).
 - `config/model_config.json` the exact current model (V4.1); `config/competitions.json` Rob's 14 leagues; `config/schedules.json` the schedule.
 - `config/benchmarks.json` the one benchmark every report quotes, written by `benchmarks.py` each Monday review.
+- `castles.py` V5 Castles: the Under 2.5 lane (castle sides), cards in `reports/castles/`, tracker in `data/castles/` (display and tracking only).
 - `docs/methodology.md` the method, `docs/backtest_baseline.md` the backtest tables, `docs/changelog.md` the history, `docs/research/` research records, `docs/research_policy.md` the rules for any change.
 - `data/predictions/predictions_log.csv` the only pre-match prediction record; `data/results/results_log.csv` the scored results.
 - `seed/football.db` a starting database, used only if branch `data` is ever missing.

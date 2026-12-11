@@ -77,7 +77,14 @@ def main():
         msg["Subject"] = subject
         msg.set_content("This report is HTML. Open it in a mail client that shows HTML, or see the attached files.")
         msg.add_alternative(html_body, subtype="html")
-        for p in (f"{outdir}/combined_{date}.pdf", f"reports/chatgpt_review/chatgpt_review_{date}_{mode}.md"):
+        castles_pdf = None
+        try:   # V5 Castles cards (Rob, 11 Dec 2026), only when castles.py ran in this job
+            import json as _json, datetime as _dt
+            _j = _json.load(open("reports/castles/latest.json"))
+            if _dt.datetime.now(_dt.timezone.utc) - _dt.datetime.fromisoformat(_j["generated_at"]) <= _dt.timedelta(hours=3): castles_pdf = _j["pdf"]
+        except Exception: pass
+        for p in (f"{outdir}/combined_{date}.pdf", castles_pdf, f"reports/chatgpt_review/chatgpt_review_{date}_{mode}.md"):
+            if p is None: continue
             if attach(msg, p): attached.append(p)
         kind = "report"
     else:

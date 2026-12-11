@@ -89,6 +89,18 @@ def research_sections(run_id, C):
                '<td style="padding:2px 6px"><b>V4.1</b></td><td style="padding:2px 6px"><b>fixture</b></td><td style="padding:2px 6px"><b>league, UK kick-off</b></td><td style="padding:2px 6px"><b>research tags</b></td></tr>' + "".join(rows) + "</table>")
     return "\n".join(out)
 
+def castles_section():
+    """V5 Castles (Under 2.5) section, display only (Rob, 11 Dec 2026). Shown when castles.py ran in this job."""
+    import json, datetime as _dt
+    p = "reports/castles/latest.json"
+    if not os.path.exists(p): return ""
+    j = json.load(open(p))
+    if _dt.datetime.now(_dt.timezone.utc) - _dt.datetime.fromisoformat(j["generated_at"]) > _dt.timedelta(hours=3): return ""
+    head = H2 + "V5 Castles: Under 2.5</h2>" + f'<p style="margin:0 0 6px;font-size:13px">{esc(j["window"])}. {j["checked"]} fixtures checked. Castle: 3+ clean sheets and scored 2+ in 1 or fewer; fortress 4+ clean sheets; pick when the opponent had 3+ goal games in 2 or fewer of 5. Backtest: castle picks 299 of 542, fortress 71 of 114.</p>'
+    if not j["picks"]: return head + '<p style="margin:0;font-size:13px">No fixture meets the Castle rule in this window.</p>'
+    rows = "".join(f'<tr><td style="padding:3px 6px"><b>{esc(x["tier"])}</b></td><td style="padding:3px 6px">{esc(x["fixture"])}</td><td style="padding:3px 6px">{esc(x["comp"])}</td><td style="padding:3px 6px">{esc(x["kickoff"])}</td><td style="padding:3px 6px;font-size:12px">{esc(x["why"])}</td></tr>' for x in j["picks"])
+    return head + f'<table style="border-collapse:collapse;font-size:13px">{rows}</table>'
+
 def main():
     run_id = sys.argv[1]; mode = run_id.split("_")[0]; st = run_id.split("_")[1]; date = f"{st[:4]}-{st[4:6]}-{st[6:8]}"
     outdir = f"reports/{'range' if mode == 'range' else mode}/{date}"
@@ -166,6 +178,7 @@ def main():
 <p style="margin:0 0 6px;font-size:13px;color:{MUTED}">High is model score 0.630 or more, Medium 0.581 to 0.630, Weak the bottom quarter of Medium. The two drivers are Scored 2+ and Let in 2+ over each side's last five league games. BTTS is secondary and never affects the Over 2.5 call: YES is the BTTS model's High band, lean YES its Medium band, or its High band with a caution when a side kept 3+ clean sheets or failed to score in 3+ of 5. A trump card (both attacks 2+ in 4 or more of 5, both defences 2+ against in 1 or fewer) is in by Rob's rule.</p>
 {shortlist}
 {research}
+{castles_section()}
 <h2 style="font-size:16px;margin:20px 0 6px;border-bottom:2px solid #111;padding-bottom:3px">Postponed, flagged, warnings</h2>
 <p style="margin:4px 0;font-size:13px">{esc("; ".join(flagged)) if flagged else "No postponed or other-status fixtures in the window."}</p>
 <p style="margin:4px 0;font-size:13px">{esc("; ".join(warnings)) if warnings else "No data-quality warnings."}</p>
