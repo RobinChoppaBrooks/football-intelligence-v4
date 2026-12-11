@@ -9,7 +9,7 @@
 #   APISPORTS_KEY secret for download.py
 #   GITHUB_TOKEN, GITHUB_REPOSITORY, GITHUB_SHA  provided by Actions
 #
-# Schedule slots (Europe/London targets): Monday 08:30 review, Monday 12:30 midweek, Friday 07:00 weekend.
+# Schedule: none. On demand only since 11 Dec 2026 (the cron lines in the workflow file are ignored below).
 # GitHub cron is UTC only, so each slot has a GMT entry and a BST entry in the workflow; this script runs the one that
 # matches today's London clock and skips the other.
 set -u
@@ -17,6 +17,8 @@ cd "$(dirname "$0")/.."
 
 CLOCK=$(TZ=Europe/London date +%Z)
 MODE=""
+# ON DEMAND ONLY (Rob, 11 Dec 2026): scheduled crons do nothing; runs start only when Rob asks (workflow_dispatch).
+if [ "${GH_EVENT:-}" = "schedule" ]; then echo "Scheduled runs are switched off (on demand only, 11 Dec 2026); nothing to do."; exit 0; fi
 case "${GH_EVENT:-}:${GH_SCHEDULE:-}:$CLOCK" in
   schedule:"30 8 * * 1":GMT  | schedule:"30 7 * * 1":BST)  MODE=review ;;
   schedule:"30 12 * * 1":GMT | schedule:"30 11 * * 1":BST) MODE=midweek ;;
@@ -82,10 +84,8 @@ if [ "$MODE" != "download-only" ] && [ "$MODE" != "prices" ] && [ "$MODE" != "fe
   python write_manifest.py "$RUN_ID" --commit "$GITHUB_SHA" || echo "manifest skipped: $?"
   case "$MODE" in
     midweek|weekend|range)
-      python render_email.py "$RUN_ID" || echo "email render skipped: $?"
-      # the job emails the rendered body itself (20 Nov 2026): a 145 KB weekend body was too large for the Claude session to
-      # carry inline. Sends a failure notice instead when the model step failed. Needs the GMAIL_* secrets; never fails the job.
-      python send_email.py "$RUN_ID" || echo "email send failed: $? (see reports/email_log/$RUN_ID.json)"
+      # no email (Rob, 11 Dec 2026): reports stay in the repository; cards are made on request in a Claude session
+      true
       ;;
   esac
 fi

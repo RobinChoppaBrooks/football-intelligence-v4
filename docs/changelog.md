@@ -40,3 +40,7 @@
 - Name: V5 here means this Castles lane. v5.py (short-Overs price portfolio, 19 Nov) keeps its files; the two are separate.
 - 11 Dec 2026 (afternoon), V5.1 (Rob): pick only when no game in either side's last 5 had more than 3 goals (replaces the opponent
   test). Backtest 76 of 136, fortress 30 of 44. Cards use the V4 clean-sheet shield (grey 0 or 1, amber 2, red 3+) on both teams.
+
+## 11 Dec 2026: on demand only, no email (Rob)
+- Scheduled runs switched off (ci/run.sh exits on any cron event); the three Claude scheduled tasks that emailed reports are turned off.
+- No email from the pipeline (send_email.py no longer called). Runs start only when Rob asks; cards are made on request.
