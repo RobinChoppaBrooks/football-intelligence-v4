@@ -30,3 +30,17 @@
   the profit found sits in pricing (short Overs underpriced, same-weekend correlation, Acca Boost).
 - v5.py: pre-registered weekly accumulator portfolio built from bookmaker prices; slip on the Friday weekend run, settled at the
   Monday review into data/v5/v5_tracker.md. Hand modes "v5 START END" and "fetch-odds" (historical price files).
+
+## 11 Dec 2026: V5 Castles lane added (Under 2.5, display and tracking only; V4.1 unchanged)
+- Rob's idea: back the low-scoring 'castle' sides as Under 2.5. Backtest in docs/research/castles/ (castles_backtest.py).
+- castles.py: pre-registered rule. Castle = 3+ clean sheets and scored 2+ in 1 or fewer in the last 5 league games; fortress = 4+ clean
+  sheets; pick (UNDER 2.5) when the opponent's games had 3+ in 2 or fewer of its last 5. Backtest: 299 of 542, fortress 71 of 114.
+- Cards PDF in reports/castles/<start>/ on the Friday weekend run (Sat to Sun) and Monday midweek run (Mon to Fri); section in the
+  email, PDF attached. Pre-match log data/castles/castles_log.csv, settled each Monday review into data/castles/castles_tracker.md.
+- Name: V5 here means this Castles lane. v5.py (short-Overs price portfolio, 19 Nov) keeps its files; the two are separate.
+- 11 Dec 2026 (afternoon), V5.1 (Rob): pick only when no game in either side's last 5 had more than 3 goals (replaces the opponent
+  test). Backtest 76 of 136, fortress 30 of 44. Cards use the V4 clean-sheet shield (grey 0 or 1, amber 2, red 3+) on both teams.
+
+## 11 Dec 2026: on demand only, no email (Rob)
+- Scheduled runs switched off (ci/run.sh exits on any cron event); the three Claude scheduled tasks that emailed reports are turned off.
+- No email from the pipeline (send_email.py no longer called). Runs start only when Rob asks; cards are made on request.
