@@ -44,3 +44,14 @@
 ## 11 Dec 2026: on demand only, no email (Rob)
 - Scheduled runs switched off (ci/run.sh exits on any cron event); the three Claude scheduled tasks that emailed reports are turned off.
 - No email from the pipeline (send_email.py no longer called). Runs start only when Rob asks; cards are made on request.
+
+## 5x5 V6 (24 Dec 2026, Rob) - on demand, alongside V4.1
+`fivex5_v6.py START END out.pdf "window"` builds weekend cards from the patterns that beat bookmaker prices in both test periods
+(found on 2023-24 and 2024-25 Over 2.5 prices, checked on 2025-26 and 2026-27, 12 leagues):
+- Strike Force: one side scored 2+ in 4+ of its last 5 league games, or both in 3+ (landed 822 Over 2.5 against 780 the prices expected in the second period).
+- Fool's Gold: both defences let in 2+ in 3+ of 5 is left out (91p back per GBP 1 at Bet365 in the second period).
+- Hidden Castle: a 3+ clean-sheet side no longer removes the fixture (629 landed against 598 expected).
+- Dead Zone (Over 2.5 at 1.90 to 2.19) and Best Price shown as a price check on every card. No odds used to select.
+- Suggested 5x5: ranks 1-5 acca 1 and so on, two strongest as Over 2.5, three as Over 1.5. Backtest, weekends 30 Aug 2025 to
+  14 Nov 2026: 37 of 161 accas landed, GBP 1.07 back per GBP 1 at best price (Over 1.5 prices estimated from the 2.5 market). Not proven.
+Pre-match picks appended to data/v6/fivex5_v6_log.csv. V4.1 cards, model and Castles V5.1 are unchanged.
