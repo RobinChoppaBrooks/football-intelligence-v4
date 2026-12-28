@@ -1,0 +1,88 @@
+{
+ "manifest_version": 1,
+ "run_id": "range_20261228_1017",
+ "mode": "range",
+ "model_version": "v4",
+ "created_at_utc": "2026-12-28 10:21:35",
+ "created_at_london": "2026-12-28 10:21:35 GMT",
+ "git_commit": "89d42014236b3366605c8217b967496e5900b4e5",
+ "fixture_window": {
+  "text": "Mon 28 Dec 2026 to Sun 03 Jan 2027"
+ },
+ "completion": {
+  "status": "ok",
+  "start_london": "2026-12-28 10:17:26",
+  "finish_london": "2026-12-28 10:20:12",
+  "message": "{\"english\": \"164 analysed, 37 selected, 0 flagged\", \"european\": \"42 analysed, 12 selected, 0 flagged\"}"
+ },
+ "model_files": {
+  "bands_model_pkl": "f48986cb2d94008a",
+  "btts_model_pkl": "56cb8dcb47618aca"
+ },
+ "database": {
+  "max_finished_kickoff_utc": "2026-12-27T19:00:00+00:00",
+  "finished_matches": 71331,
+  "scheduled_matches": 6019,
+  "scored_but_not_finished": 14
+ },
+ "counts": {
+  "fixtures": 206,
+  "by_classification": {
+   "rejected": 157,
+   "Medium": 45,
+   "High": 4
+  },
+  "btts_yes": 4,
+  "competitions": 12
+ },
+ "report_files": [
+  {
+   "path": "reports/range/2026-12-28/english_2026-12-28.pdf",
+   "bytes": 205135,
+   "sha256_16": "46b048c65098d230"
+  },
+  {
+   "path": "reports/range/2026-12-28/english_2026-12-28.csv",
+   "bytes": 89142,
+   "sha256_16": "812d87fe530c3762"
+  },
+  {
+   "path": "reports/range/2026-12-28/european_2026-12-28.pdf",
+   "bytes": 104421,
+   "sha256_16": "11102296e2ae5cd2"
+  },
+  {
+   "path": "reports/range/2026-12-28/european_2026-12-28.csv",
+   "bytes": 22125,
+   "sha256_16": "1b0e87c762903c26"
+  },
+  {
+   "path": "reports/range/2026-12-28/combined_2026-12-28.pdf",
+   "bytes": 255294,
+   "sha256_16": "0312b1804703074a"
+  },
+  {
+   "path": "reports/range/2026-12-28/combined_2026-12-28.csv",
+   "bytes": 110962,
+   "sha256_16": "1742ba53f370bdc0"
+  },
+  {
+   "path": "reports/range/2026-12-28/predictions_2026-12-28.json",
+   "bytes": 201372,
+   "sha256_16": "97b3585a54a4d524"
+  },
+  {
+   "path": "reports/chatgpt_review/chatgpt_review_2026-12-28_range.md",
+   "bytes": 59352,
+   "sha256_16": "186ef465c72751f0"
+  }
+ ],
+ "missing_files": [],
+ "data_quality_warnings": [
+  "english competitions with no fixtures: FA Cup, EFL Cup",
+  "european competitions with no fixtures: Bundesliga, Eredivisie, Super Lig, Scottish Cup, Scottish League Cup, Champions League, Europa League, Conference League, DFB Pokal, KNVB Beker, Coupe de France, Turkish Cup, Copa del Rey",
+  "2 fixtures with fewer than five league games for a side",
+  "14 matches in the database carry a score but are not FT/AET/PEN (abandoned, awarded or cancelled); neither the card nor the model counts them as results since 29 Oct"
+ ],
+ "complete": true
+}

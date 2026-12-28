@@ -1,0 +1,50 @@
+rank,status,provisional,fixture_id,kickoff_uk,competition,home,away,attack,scored2_of5,goals_scored,defence,let_in2_of5,goals_let_in,v41_band
+1,STRONG,False,1556752,2026-12-30T19:45:00+00:00,Scottish Premiership,Rangers,Dundee,Rangers,5,15,Dundee,4,10,High
+2,STRONG,False,1557540,2026-12-29T20:15:00+00:00,Premier League,Everton,Manchester City,Manchester City,4,10,Everton,5,10,Not picked
+3,STRONG,False,1557543,2026-12-30T20:15:00+00:00,Premier League,Ipswich,Chelsea,Chelsea,4,11,Ipswich,4,11,Not picked
+4,STRONG,False,1588538,2026-12-28T15:00:00+00:00,National League South,Dover,Ebbsfleet United,Ebbsfleet United,5,13,Dover,3,7,Not picked
+5,STRONG,False,1556930,2027-01-02T15:00:00+00:00,Scottish Championship,Stenhousemuir,Partick,Partick,4,12,Stenhousemuir,3,12,Not covered
+6,STRONG,False,1587985,2026-12-28T15:00:00+00:00,National League North,Merthyr Town,Brackley Town,Brackley Town,4,8,Merthyr Town,3,15,Not picked
+7,STRONG,False,1588544,2026-12-28T15:00:00+00:00,National League South,Weston-super-Mare,Truro City,Truro City,4,14,Weston-super-Mare,3,7,Medium
+8,STRONG,False,1557844,2027-01-02T15:00:00+00:00,Scottish League Two,Annan Athletic,Spartans,Spartans,4,13,Annan Athletic,3,8,Not covered
+9,STRONG,False,1563940,2026-12-29T19:45:00+00:00,League Two,Newport County,Shrewsbury,Newport County,4,8,Shrewsbury,3,12,Not picked
+10,STRONG,False,1585431,2026-12-28T15:00:00+00:00,National League,AFC Hornchurch,Boreham Wood,Boreham Wood,4,11,AFC Hornchurch,3,8,Medium
+11,STRONG,False,1556750,2026-12-30T19:45:00+00:00,Scottish Premiership,Hibernian,St Mirren,St Mirren,4,10,Hibernian,3,9,Medium
+12,STRONG,False,1588539,2026-12-28T15:00:00+00:00,National League South,Farnham Town,Dorking Wanderers,Dorking Wanderers,4,10,Farnham Town,3,8,Medium
+13,SOLID,False,1556753,2026-12-30T19:45:00+00:00,Scottish Premiership,St Johnstone,Heart Of Midlothian,Heart Of Midlothian,3,14,St Johnstone,5,16,Not picked
+14,SOLID,False,1557848,2027-01-02T15:00:00+00:00,Scottish League Two,Stirling Albion,Dumbarton,Dumbarton,3,8,Stirling Albion,4,14,Not covered
+15,SOLID,False,1575586,2026-12-28T18:00:00+00:00,Primeira Liga,Maritimo,SC Braga,SC Braga,3,10,Maritimo,4,10,Not picked
+16,SOLID,False,1585432,2026-12-28T15:00:00+00:00,National League,Sutton Utd,Southend,Southend,3,9,Sutton Utd,4,10,Not picked
+17,SOLID,False,1563370,2026-12-29T18:00:00+00:00,Championship,Wrexham,Blackburn,Wrexham,3,7,Blackburn,4,11,Not picked
+18,SOLID,False,1588533,2026-12-28T15:00:00+00:00,National League South,AFC Totton,Farnborough,AFC Totton,3,8,Farnborough,4,9,Not picked
+19,SOLID,False,1585429,2026-12-28T15:00:00+00:00,National League,FC Halifax Town,Scunthorpe,FC Halifax Town,3,9,Scunthorpe,3,12,Medium
+20,SOLID,False,1588541,2026-12-28T15:00:00+00:00,National League South,Horsham,Tonbridge Angels,Tonbridge Angels,3,11,Horsham,3,9,Not picked
+21,SOLID,False,1585425,2026-12-28T15:00:00+00:00,National League,AFC Fylde,Gateshead,AFC Fylde,3,9,Gateshead,3,10,Medium
+22,SOLID,False,1563942,2026-12-29T19:45:00+00:00,League Two,Port Vale,Bristol Rovers,Port Vale,3,11,Bristol Rovers,3,8,Not picked
+23,SOLID,False,1587990,2026-12-29T19:45:00+00:00,National League North,South Shields,Darlington 1883,South Shields,3,9,Darlington 1883,3,10,Medium
+24,SOLID,False,1563359,2026-12-29T20:00:00+00:00,Championship,Birmingham,Cardiff,Cardiff,3,12,Birmingham,3,7,Not picked
+25,SOLID,False,1585435,2026-12-28T15:00:00+00:00,National League,Woking,Yeovil Town,Yeovil Town,3,10,Woking,3,8,Medium
+26,SOLID,False,1587982,2026-12-28T15:00:00+00:00,National League North,Bedford Town,King's Lynn Town,Bedford Town,3,10,King's Lynn Town,3,8,Not picked
+27,SOLID,False,1585436,2026-12-28T15:00:00+00:00,National League,Worthing,Aldershot Town,Worthing,3,7,Aldershot Town,3,10,Not picked
+28,SOLID,False,1563361,2026-12-29T19:45:00+00:00,Championship,Burnley,Lincoln,Lincoln,3,7,Burnley,3,10,Not picked
+29,SOLID,False,1575581,2026-12-29T20:45:00+00:00,Primeira Liga,Benfica,Sporting CP,Sporting CP,3,11,Benfica,3,6,Medium
+30,SOLID,False,1587986,2026-12-28T15:00:00+00:00,National League North,Morecambe,Marine,Marine,3,8,Morecambe,3,8,Medium
+31,SOLID,False,1557544,2026-12-30T19:30:00+00:00,Premier League,Manchester United,Sunderland,Sunderland,3,8,Manchester United,3,8,Not picked
+,STRONG,True,1587994,2027-01-02T15:00:00+00:00,National League North,Bedford Town,Brackley Town,Brackley Town,4,8,Bedford Town,5,12,Medium
+,STRONG,True,1588545,2027-01-02T15:00:00+00:00,National League South,AFC Totton,Truro City,Truro City,4,14,AFC Totton,4,11,Medium
+,STRONG,True,1556759,2027-01-03T14:30:00+00:00,Scottish Premiership,St Mirren,Aberdeen,St Mirren,4,10,Aberdeen,4,11,Medium
+,STRONG,True,1585437,2027-01-02T15:00:00+00:00,National League,AFC Fylde,Boreham Wood,Boreham Wood,4,11,AFC Fylde,3,10,Not picked
+,SOLID,True,1563378,2027-01-01T15:00:00+00:00,Championship,Southampton,Cardiff,Cardiff,3,12,Southampton,4,13,Not picked
+,SOLID,True,1588004,2027-01-02T15:00:00+00:00,National League North,Spennymoor Town,Worksop Town,Worksop Town,3,9,Spennymoor Town,4,11,Not picked
+,SOLID,True,1588555,2027-01-02T15:00:00+00:00,National League South,Torquay,Farnborough,Torquay,3,9,Farnborough,4,9,Medium
+,SOLID,True,1588554,2027-01-02T15:00:00+00:00,National League South,Maidenhead,Salisbury,Salisbury,3,9,Maidenhead,3,15,Medium
+,SOLID,True,1587997,2027-01-02T15:00:00+00:00,National League North,Merthyr Town,Harborough Town,Harborough Town,3,7,Merthyr Town,3,15,Medium
+,SOLID,True,1588552,2027-01-02T15:00:00+00:00,National League South,Hampton & Richmond,Tonbridge Angels,Tonbridge Angels,3,11,Hampton & Richmond,3,11,Not picked
+,SOLID,True,1585447,2027-01-02T15:00:00+00:00,National League,Woking,Scunthorpe,Woking,3,10,Scunthorpe,3,12,Medium
+,SOLID,True,1587998,2027-01-02T15:00:00+00:00,National League North,Morecambe,Hebburn Town,Morecambe,3,11,Hebburn Town,3,8,Medium
+,SOLID,True,1557550,2027-01-02T12:30:00+00:00,Premier League,Brighton,Manchester United,Brighton,3,10,Manchester United,3,8,Not picked
+,SOLID,True,1587995,2027-01-02T15:00:00+00:00,National League North,Buxton,Darlington 1883,Darlington 1883,3,10,Buxton,3,8,Not picked
+,SOLID,True,1588550,2027-01-02T15:00:00+00:00,National League South,Dover,Maidstone Utd,Maidstone Utd,3,11,Dover,3,7,Not picked
+,SOLID,True,1585448,2027-01-02T15:00:00+00:00,National League,Worthing,Kidderminster Harriers,Worthing,3,7,Kidderminster Harriers,3,11,Medium
+,SOLID,True,1587993,2027-01-02T15:00:00+00:00,National League North,AFC Telford United,Marine,Marine,3,8,AFC Telford United,3,9,Not picked
+,SOLID,True,1585440,2027-01-02T15:00:00+00:00,National League,Carlisle,Solihull Moors,Solihull Moors,3,10,Carlisle,3,7,High
